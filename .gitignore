@@ -1,0 +1,9 @@
+# World archives are published via GitHub Releases
+*.zip
+
+# Third-party reference materials & build intermediates
+ref/
+scripts/__pycache__/
+scripts/hitwh_builder
+*.pyc
+.DS_Store
