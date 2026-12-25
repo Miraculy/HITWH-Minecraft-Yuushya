@@ -1,20 +1,38 @@
-# 哈尔滨工业大学（威海）1:1 Minecraft 校园世界（Yuushya 方块小镇版）
+# 哈尔滨工业大学（威海）1.5:1 Minecraft 校园世界（Yuushya 方块小镇版）
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的 1:1 公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）1:1 校园地图存档。
+本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）校园地图存档。
 
-> **地图存档下载**：请直接前往本仓库右侧 **[Releases (`v1.0.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_MC1.21.1_Yuushya.zip`（29.0 MB）。
+自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并率先完成 **图书馆（1F–5F）** 与 **主楼（H 楼，B1–5F）** 的室内精装与纯原版命令方块互动电梯（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
+
+> **最新存档下载**：请前往 **[Releases (`v1.1.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v1.1.0_MC1.21.1_Yuushya.zip`（42.3 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
 
 ---
 
-## 实机光影截图预览
+## 实机光影截图预览（v1.1.0 · 1.5:1 精装版）
 
 > 以下均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下实机渲染拍摄。
 
-| 主楼（H 楼）与阳光广场全景 | 南校门正面与研学楼穹顶 |
+### 室内精装与互动电梯（图书馆 & 主楼 H 楼）
+
+| 图书馆 3F–5F 挑高中庭与 4 格宽中庭横梯 | 图书馆 2F 双部互动电梯厅（6 格层高） |
 | :---: | :---: |
-| ![主楼与阳光广场](previews/ingame_complementary_32c.png) | ![南校门正面](previews/ingame_angle_south_gate.png) |
+| ![1.5x 图书馆挑高中庭](previews/ingame_15x_lib_atrium.png) | ![1.5x 图书馆互动电梯厅](previews/ingame_15x_lib_elev.png) |
+
+| 图书馆 3F 开架书库与阅览自习区（5 格净高） | 主楼 1F–2F 11 格通高大堂与暗藏电梯柱 |
+| :---: | :---: |
+| ![1.5x 图书馆阅览区](previews/ingame_15x_lib_reading.png) | ![1.5x 主楼通高大堂](previews/ingame_15x_main_lobby.png) |
+
+| 主楼 4F 13 格挑高红色大礼堂（含两侧 5F 挑台） | 主楼东翼 2F 双部互动电梯厅 |
+| :---: | :---: |
+| ![1.5x 主楼大礼堂](previews/ingame_15x_main_auditorium.png) | ![1.5x 主楼东翼电梯厅](previews/ingame_15x_main_elev.png) |
+
+### 室外校园全景
+
+| 1.5:1 阳光广场圆弧柱廊、日月湖与主楼 | 南校门正面与研学楼穹顶 |
+| :---: | :---: |
+| ![1.5x 室外阳光广场与主楼](previews/ingame_15x_exterior_main.png) | ![南校门正面](previews/ingame_angle_south_gate.png) |
 
 | 田径体育场与明学楼俯瞰 | 图书馆西侧主入口正立面 |
 | :---: | :---: |
@@ -33,18 +51,23 @@
 - **加载器**：`Fabric Loader`（实测 `0.20.1`，`0.16+` 均可）
 - **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距建议 `6G`）
 
-### 2. 安装存档
-1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_MC1.21.1_Yuushya.zip`。
-2. 解压得到 `HITWH_Campus` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
-3. 出生点位于 **南校门广场 `(0, 69, 366)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
-4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图里看到预置的 **36 个威海校区地标传送点**。
+### 2. 安装存档与地标
+1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v1.1.0_MC1.21.1_Yuushya.zip`。
+2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
+3. 出生点位于 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
+4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_15x_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图（按 `M` 键）里看到预置的 **36 个 1.5:1 威海校区地标传送点**。
 
-### 3. Mod 清单
+### 3. 互动电梯玩法（纯原版命令方块，无需额外 Mod）
+- **图书馆（1F–5F）** 与 **主楼东翼（1F–5F + B1）** 均设有玻璃滑动门双部电梯，主楼 1F 通高大堂右侧立柱亦设有快捷选层按钮（所有命令方块完全隐藏在深石墙体内）：
+  - **中间石质按钮**：弹出彩色聊天框选层菜单（带铃声），点击任意楼层即可直达；
+  - **两侧木质按钮**：直接一键 **▲ 上一层 / ▼ 下一层**（动作栏显示到达楼层）。
 
-#### 必装 Mod（缺少会导致建筑/道路方块缺失或无法进入）
+### 4. Mod 清单
+
+#### 必装 Mod（缺少会导致建筑/道路/室内家具方块缺失或无法进入）
 | Mod | 实测版本 | 说明 |
 | :--- | :--- | :--- |
-| **Yuushya Townscape（方块小镇）** | `2.3.0` (`yuushya-1.21.0-fabric-2.3.0.jar`) | **核心必装**，全图 300 万+ 现代建筑幕墙、沥青道路、标线、校门、路灯、装饰方块 |
+| **Yuushya Townscape（方块小镇）** | `2.3.0` (`yuushya-1.21.0-fabric-2.3.0.jar`) | **核心必装**，全图 719 万+ 现代建筑幕墙、沥青道路、标线、路灯与室内家具方块 |
 | **Architectury API** | `13.0.12` (`architectury-13.0.12-fabric.jar`) | Yuushya 必装前置 |
 | **Fabric API** | `0.116.19+1.21.1` (`fabric-api-0.116.19+1.21.1.jar`) | Fabric 必装前置 |
 
@@ -69,23 +92,23 @@
 
 ---
 
-## 校园主要地标坐标（可直接 `/tp x y z`）
+## 校园主要地标坐标（1.5:1 版 · 可直接 `/tp x y z`）
 
-- **南校门（出生点）**：`0 69 366`
-- **哈工大星雕塑（哈工大路南端）**：`5 69 748`
-- **校训石（规格严格 功夫到家）**：`0 69 227`
-- **阳光广场**：`0 69 90`
-- **主楼（H 楼）**：`0 69 16`
-- **日湖 / 月湖与红顶小屋**：`65 69 130` / `-93 69 129`
-- **田径体育场**：`-265 69 145`
-- **图书馆**：`-265 93 -727`
-- **探海楼**：`-391 89 -799`
-- **研学楼（1 号楼）与研究院**：`156 71 324` / `235 71 324`
-- **功学楼（G 楼）/ 明学楼（M 楼）**：`-175 69 19` / `-265 69 24`
-- **宁学楼（N 楼）**：`-351 85 -603`
-- **学子餐厅 / 学苑餐厅 / 天雅轩餐厅**：`-265 78 -398` / `-177 79 -240` / `66 95 -485`
-- **金海滩与小石岛防波堤**：`-960 66 -160` / `-900 70 -860`
-- **十四公寓（高区坡地）**：`160 110 -535`
+- **南校门（出生点）**：`0 72 549`
+- **哈工大星雕塑（哈工大路南端）**：`8 72 1122`
+- **校训石（规格严格 功夫到家）**：`0 72 340`
+- **阳光广场**：`0 72 135`
+- **主楼（H 楼）1F 通高大堂**：`0 82 2`（4F 大礼堂：`0 102 -50` · 东翼电梯：`68 87 -18`）
+- **图书馆 2F 门厅与电梯厅**：`-415 108 -1090`（3F 挑高中庭：`-396 118 -1100`）
+- **日湖 / 月湖与红顶小屋**：`98 72 195` / `-140 72 194`
+- **田径体育场**：`-398 72 218`
+- **探海楼**：`-586 102 -1198`
+- **研学楼（1 号楼）与研究院**：`234 76 486` / `352 76 486`
+- **功学楼（G 楼）/ 明学楼（M 楼）**：`-262 72 28` / `-398 72 36`
+- **宁学楼（N 楼）**：`-526 96 -904`
+- **学子餐厅 / 学苑餐厅 / 天雅轩餐厅**：`-398 86 -597` / `-266 88 -360` / `99 112 -728`
+- **金海滩与小石岛防波堤**：`-1440 68 -240` / `-1350 74 -1290`
+- **十四公寓（高区坡地）**：`240 134 -802`
 
 ---
 
@@ -95,7 +118,7 @@
 
 ### 上游校园模型与参考资料
 - [**山海之间 · 哈尔滨工业大学（威海） — `zimingz2004/hitwh-campus-film`**](https://github.com/zimingz2004/hitwh-campus-film)：哈工大（威海）三维校园重建基础场景原项目（奶蛙物语的校园场景上游），为全校地形、建筑群与海岸地貌奠定了核心模型基础。
-- [**哈威奶蛙物语 (HITWH MilkFrog) — `Pakaqiu007/hitwh-milkfrog`**](https://github.com/Pakaqiu007/hitwh-milkfrog)：基于 `hitwh-campus-film` 打造的哈工大（威海）3D 开放世界校园漫游游戏，提供直接用于本存档构建的 1:1 校园模型、精确卫星配准参数、室内分区及陈设数据。
+- [**哈威奶蛙物语 (HITWH MilkFrog) — `Pakaqiu007/hitwh-milkfrog`**](https://github.com/Pakaqiu007/hitwh-milkfrog)：基于 `hitwh-campus-film` 打造的哈工大（威海）3D 开放世界校园漫游游戏，提供直接用于本存档构建的校园模型、精确卫星配准参数、室内分区及陈设数据。
 - [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)：提供校园平面参考图、卫星配准资料与实景照片，用于建筑外立面色彩、地标细节与校园布局核对。
 - **地理与地形底图数据**：地图数据 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)；地形数据包含经处理的 Copernicus DEM (2021) 数据（© DLR e.V. 2010–2014 & © Airbus Defence and Space GmbH 2014–2018，由欧盟与欧空局基于 COPERNICUS 提供）。
 
