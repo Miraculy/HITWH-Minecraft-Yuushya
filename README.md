@@ -1,6 +1,10 @@
 # 哈尔滨工业大学（威海）1:1 Minecraft 校园世界（Yuushya 方块小镇版）
 
-基于 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 提供的 1:1 公制校园 3D 模型与卫星配准参数，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组构建的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）1:1 校园存档与生成工具链。
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
+
+> **说明**：本仓库**仅用于发布 Minecraft 地图存档与实机预览图**，不包含生成脚本。
+
+本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的 1:1 公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）1:1 校园地图存档。
 
 > **地图存档下载**：请直接前往本仓库右侧 **[Releases (`v1.0.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_MC1.21.1_Yuushya.zip`（29.0 MB）。
 
@@ -35,7 +39,7 @@
 1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_MC1.21.1_Yuushya.zip`。
 2. 解压得到 `HITWH_Campus` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
 3. 出生点位于 **南校门广场 `(0, 69, 366)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
-4. （可选）从 Release 下载 `mw$default_1.txt`，放到实例的 `xaero/minimap/HITWH_Campus/dim%0/` 目录中，即可在 Xaero 小地图/大地图里看到预置的 **36 个威海校区地标传送点**。
+4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图里看到预置的 **36 个威海校区地标传送点**。
 
 ### 3. Mod 清单
 
@@ -87,27 +91,30 @@
 
 ---
 
-## 生成脚本说明
-
-- `scripts/extract_calibrated_campus.mjs`：解包离线 1:1 校园 glTF 并执行卫星配准与坡地校准
-- `scripts/prepare_palette_and_textures.py`：解析 Yuushya 2.3.0 已注册方块状态与贴图色彩，构建合法校验的方块色板
-- `scripts/pack_instances_and_materials.py`：打包树木、灌木、路灯、空调外机、单车、锥桶、路网中心线与 36 处地标
-- `scripts/hitwh_builder.cpp`：C++17 OpenMP 多线程体素化、建筑精修与 Minecraft 1.21.1 Anvil `.mca` 世界生成器
-- `scripts/finalize_world_and_config.py`：生成 `level.dat`、存档图标、`options.txt` 与 Xaero 地标配置
-- `scripts/install_xmcl_modpack.py`：XMCL 的 Java 21、Minecraft 1.21.1 + Fabric 整合包自动配置脚本
-
----
-
 ## 鸣谢（Acknowledgements）
 
-本项目的校园地形、建筑还原与 Minecraft 实机渲染离不开以下开源项目与创作者的贡献，在此致以诚挚感谢：
+本存档的校园地形、建筑还原与 Minecraft 实机渲染离不开以下上游项目与创作者的贡献，在此致以诚挚感谢：
 
-### 校园模型与参考资料
-- [**哈威奶蛙物语 (HITWH MilkFrog) — `Pakaqiu007/hitwh-milkfrog`**](https://github.com/Pakaqiu007/hitwh-milkfrog)：提供哈工大（威海）1:1 3D 开放世界校园模型、精确卫星配准参数、建筑/道路/景观实例及室内空间数据，是本世界生成的核心数据来源。
+### 上游校园模型与参考资料
+- [**山海之间 · 哈尔滨工业大学（威海） — `zimingz2004/hitwh-campus-film`**](https://github.com/zimingz2004/hitwh-campus-film)：哈工大（威海）三维校园重建基础场景原项目（奶蛙物语的校园场景上游），为全校地形、建筑群与海岸地貌奠定了核心模型基础。
+- [**哈威奶蛙物语 (HITWH MilkFrog) — `Pakaqiu007/hitwh-milkfrog`**](https://github.com/Pakaqiu007/hitwh-milkfrog)：基于 `hitwh-campus-film` 打造的哈工大（威海）3D 开放世界校园漫游游戏，提供直接用于本存档构建的 1:1 校园模型、精确卫星配准参数、室内分区及陈设数据。
 - [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)：提供校园平面参考图、卫星配准资料与实景照片，用于建筑外立面色彩、地标细节与校园布局核对。
+- **地理与地形底图数据**：地图数据 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)；地形数据包含经处理的 Copernicus DEM (2021) 数据（© DLR e.V. 2010–2014 & © Airbus Defence and Space GmbH 2014–2018，由欧盟与欧空局基于 COPERNICUS 提供）。
 
 ### Minecraft 模组与开源生态
 - **Yuushya 方块小镇（Yuushya Townscape & Modelling）**：[官网](https://yuushya.com/townscape/) · [源码仓库](https://gitee.com/yuushyatownscape/yuushya-townscape) · [MCMOD 百科](https://www.mcmod.cn/class/4656.html) — 提供丰富的现代建筑、道路标线、路灯与室内外精细方块。
 - **Fabric 与前置库**：[`FabricMC/fabric`](https://github.com/FabricMC/fabric)（Fabric API）、[`architectury/architectury-api`](https://github.com/architectury/architectury-api)（Architectury API）。
 - **渲染、连接纹理与性能优化**：[`CaffeineMC/sodium`](https://github.com/CaffeineMC/sodium)（Sodium）、[`CaffeineMC/lithium-fabric`](https://github.com/CaffeineMC/lithium-fabric)（Lithium）、[`IrisShaders/Iris`](https://github.com/IrisShaders/Iris)（Iris Shaders）、[`PepperCode1/Continuity`](https://github.com/PepperCode1/Continuity)（Continuity）、[`malte0811/FerriteCore`](https://github.com/malte0811/FerriteCore)（FerriteCore）。
 - **校园地图导航与光影展示**：[Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) & [Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)，以及用于实机预览图渲染的 Complementary Unbound 光影包。
+
+---
+
+## 许可协议（License）
+
+本仓库**仅包含 Minecraft 地图存档、路径点与实机预览图**，采用 [**知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）**](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 发布，完整协议条款见 [LICENSE](LICENSE)：
+
+- **署名（BY）**：转载、分享或二次创作时请注明本仓库及上游项目出处；
+- **非商业性使用（NC）**：严禁将本存档用于任何商业用途或付费倒卖；
+- **相同方式共享（SA）**：基于本存档进行修改、扩建并重新发布时，须继续采用相同的 CC BY-NC-SA 4.0 协议共享。
+
+> **第三方版权声明**：上述 CC BY-NC-SA 4.0 协议仅适用于本仓库发布的 Minecraft 地图存档与预览图；上游三维校园模型（`hitwh-campus-film`、`hitwh-milkfrog`）、校园参考资料（`hitwh-campus-materials`）、地形底图数据（OpenStreetMap、Copernicus DEM）以及 Yuushya 等第三方 Minecraft 模组/光影包的版权均归其各自原作者所有。

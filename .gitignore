@@ -1,9 +1,10 @@
 # World archives are published via GitHub Releases
 *.zip
 
+# Local generation toolchain (repository publishes world saves & previews only)
+scripts/
+
 # Third-party reference materials & build intermediates
 ref/
-scripts/__pycache__/
-scripts/hitwh_builder
 *.pyc
 .DS_Store
