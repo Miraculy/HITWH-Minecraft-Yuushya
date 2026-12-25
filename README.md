@@ -1,6 +1,6 @@
 # 哈尔滨工业大学（威海）1:1 Minecraft 校园世界（Yuushya 方块小镇版）
 
-基于离线 3D 校园模型（1:1 公制 glTF 与卫星配准参数）及公开校园资料（[`Excapesx/hitwh-campus-materials`](https://github.com/Excapesx/hitwh-campus-materials)），结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组构建的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）1:1 校园存档与生成工具链。
+基于 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 提供的 1:1 公制校园 3D 模型与卫星配准参数，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组构建的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）1:1 校园存档与生成工具链。
 
 > **地图存档下载**：请直接前往本仓库右侧 **[Releases (`v1.0.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_MC1.21.1_Yuushya.zip`（29.0 MB）。
 
@@ -95,3 +95,19 @@
 - `scripts/hitwh_builder.cpp`：C++17 OpenMP 多线程体素化、建筑精修与 Minecraft 1.21.1 Anvil `.mca` 世界生成器
 - `scripts/finalize_world_and_config.py`：生成 `level.dat`、存档图标、`options.txt` 与 Xaero 地标配置
 - `scripts/install_xmcl_modpack.py`：XMCL 的 Java 21、Minecraft 1.21.1 + Fabric 整合包自动配置脚本
+
+---
+
+## 鸣谢（Acknowledgements）
+
+本项目的校园地形、建筑还原与 Minecraft 实机渲染离不开以下开源项目与创作者的贡献，在此致以诚挚感谢：
+
+### 校园模型与参考资料
+- [**哈威奶蛙物语 (HITWH MilkFrog) — `Pakaqiu007/hitwh-milkfrog`**](https://github.com/Pakaqiu007/hitwh-milkfrog)：提供哈工大（威海）1:1 3D 开放世界校园模型、精确卫星配准参数、建筑/道路/景观实例及室内空间数据，是本世界生成的核心数据来源。
+- [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)：提供校园平面参考图、卫星配准资料与实景照片，用于建筑外立面色彩、地标细节与校园布局核对。
+
+### Minecraft 模组与开源生态
+- **Yuushya 方块小镇（Yuushya Townscape & Modelling）**：[官网](https://yuushya.com/townscape/) · [源码仓库](https://gitee.com/yuushyatownscape/yuushya-townscape) · [MCMOD 百科](https://www.mcmod.cn/class/4656.html) — 提供丰富的现代建筑、道路标线、路灯与室内外精细方块。
+- **Fabric 与前置库**：[`FabricMC/fabric`](https://github.com/FabricMC/fabric)（Fabric API）、[`architectury/architectury-api`](https://github.com/architectury/architectury-api)（Architectury API）。
+- **渲染、连接纹理与性能优化**：[`CaffeineMC/sodium`](https://github.com/CaffeineMC/sodium)（Sodium）、[`CaffeineMC/lithium-fabric`](https://github.com/CaffeineMC/lithium-fabric)（Lithium）、[`IrisShaders/Iris`](https://github.com/IrisShaders/Iris)（Iris Shaders）、[`PepperCode1/Continuity`](https://github.com/PepperCode1/Continuity)（Continuity）、[`malte0811/FerriteCore`](https://github.com/malte0811/FerriteCore)（FerriteCore）。
+- **校园地图导航与光影展示**：[Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) & [Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)，以及用于实机预览图渲染的 Complementary Unbound 光影包。
