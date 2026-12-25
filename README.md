@@ -2,8 +2,6 @@
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **说明**：本仓库**仅用于发布 Minecraft 地图存档与实机预览图**，不包含生成脚本。
-
 本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的 1:1 公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）1:1 校园地图存档。
 
 > **地图存档下载**：请直接前往本仓库右侧 **[Releases (`v1.0.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_MC1.21.1_Yuushya.zip`（29.0 MB）。
