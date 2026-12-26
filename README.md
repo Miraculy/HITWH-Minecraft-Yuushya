@@ -1,137 +1,208 @@
-# 哈尔滨工业大学（威海）1.5:1 Minecraft 校园世界（Yuushya 方块小镇版）
+<div align="center">
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
+# 哈尔滨工业大学（威海）1.5:1 Minecraft 校园世界
 
-本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）校园地图存档。
+**山海之间 · Yuushya 方块小镇实景复刻版**
 
-本地图以 **1.5:1** 比例还原校园，包含 55 栋有室内空间的建筑。你可以从南校门出发，经过日月湖和阳光广场前往主楼，进入图书馆、教室、食堂和公寓，也可以沿海岸前往金海滩。原 1:1 版保留在 [v1.0.0](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0)。
+<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.0.5-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
 
-> **[下载 v2.0.5 地图与配套地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5)**（26 MB · 已通过全图 30,780 区块 13 维度零缺陷自动质检）。本次在 `v2.0.4`（南校门/校训石/哈工大星 3D 文字匾额、田径/篮球/网球场真实涂装、主楼透光南窗、453 张 100% 可入睡床铺、安学楼与图书馆动线修通）基础上，全面修复全校 **284 盏路灯朝向**（中轴大道 18 盏全部对称向内悬挑、主干道蓝白路灯消除 90° 偏转、园灯与广场灯按路面铺装精准定向，并将夜间补光移至灯罩正下方）。升级前请备份原存档，并同步更新地标包。
+[快速下载](#download) · [全校航拍](#aerial) · [校园风光](#exterior) · [室内精装](#interior) · [安装指南](#install) · [地标传送](#teleport) · [鸣谢](#acknowledgements)
+
+<br/>
+
+<img src="previews/aerial_dh_campus_hero.jpg" alt="哈尔滨工业大学（威海）1.5:1 东南中轴线实机航拍全景" width="100%" />
+
+<sub>实机航拍（东南中轴线视角）：研究院穹顶 → 南校门 → 校训石 → 日月湖与阳光广场 → 主楼 H 塔尖 → 体育场与图书馆 → 金海滩与黄海</sub>
+
+</div>
 
 ---
 
-## 实机光影截图预览（v2.0.5 · 路灯朝向全修 & 地标/运动场/室内可玩性完整版）
+<a id="overview"></a>
 
-> 以下均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下实机渲染拍摄。
+## 项目简介
 
-### v2.0.4 亮点新增：校园 3D 匾额、运动场真实涂装、主楼南窗与 B1 双创基地
+本存档基于 [**山海之间 · 哈尔滨工业大学（威海）(`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）校园地图存档。
+
+本地图以 **1.5:1** 比例还原整座校园与山海地貌：你可以从南校门出发，穿过校训石、日月湖与阳光广场直抵主楼，自由探索图书馆、教学楼、食堂、实验室与高层公寓，也可以沿海岸漫步金海滩与小石岛防波堤。原 1:1 版本保留在 [v1.0.0](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0)。
+
+| 地图规模 | 比例与真实地形 | 建筑与可玩交互 | 自动质检与版本 |
+| :---: | :---: | :---: | :---: |
+| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓高区 `Y=136~145` | **`55` 栋室内精装建筑**<br/>`12` 组暗藏互动电梯 · `453` 张可入睡床铺 | **`v2.0.5`（26 MB）**<br/>30,780 区块 13 维度零缺陷质检通过 |
+
+<a id="download"></a>
+
+> [!TIP]
+> **立即获取最新版**：前往 [**Releases · v2.0.5**](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`（26 MB）与配套的 36 地标路径点包 `HITWH_Xaero_Waypoints_15x_36.zip`。升级前请备份原有存档并同步更新地标包。
+
+<details>
+<summary>查看 v2.0.4 ~ v2.0.5 更新亮点</summary>
+
+- **v2.0.5（最新）**：全面修复全校 **284 盏路灯朝向**——中轴大道 18 盏路灯全部对称向内悬挑，主干道蓝白路灯消除 90° 偏转，园灯与广场灯按路面铺装精准定向，并将夜间补光移至灯罩正下方；全图 30,780 区块通过 13 维度零缺陷自动质检。
+- **v2.0.4**：新增南校门 / 校训石 / 哈工大星 3D 文字匾额、田径场红白跑道与 15 片篮球场 / 13 片网球场真实涂装、主楼透光南窗与 B1 双创基地（清空 4,012 格土石 + 93 盏照明）、全校 453 张 100% 可入睡床铺，并修通安学楼与图书馆动线。
+
+</details>
+
+---
+
+<a id="aerial"></a>
+
+## 全校高空实机航拍（Distant Horizons 320 区块全图实景）
+
+> 以下三张全尺寸航拍（含顶部封面主图）均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Distant Horizons 2.4.5-b（320 区块远视距）+ Complementary Unbound r5.10.1** 环境下，于无 HUD 旁观者无人机机位实机渲染拍摄，完整加载全图 `30,780` 个区块。
+
+### 西南海面 45° 全图山海全景（`2560 × 1440`）
+
+<div align="center">
+  <img src="previews/aerial_dh_oblique_45.jpg" alt="西南海面 45° 全图山海全景" width="100%" />
+  <sub>从西南黄海海面上空望向东北山脊：金海滩海岸线、小石岛防波堤、校园核心建筑群、田径体育场与东北部山地高区公寓尽收眼底</sub>
+</div>
+
+<br/>
+
+### 超高空垂直光影全貌图（`1900 × 2000` · 上北下南）
+
+<div align="center">
+  <img src="previews/aerial_dh_topdown.jpg" alt="超高空垂直光影全貌图" width="72%" />
+  <br/>
+  <sub>全图几何中心 <code>(-696, 2195, -240)</code> 上空垂直俯拍，完整框选全部 2,736 × 2,880 格校园与海岸轮廓</sub>
+</div>
+
+---
+
+<a id="exterior"></a>
+
+## 校园地标与室外风光
+
+> 以下近景与室内实机截图均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下拍摄。
 
 | 南校门 3D 金色文字匾额《哈尔滨工业大学（威海）》 | 校训石《规格严格　功夫到家》与主楼南立面新玻璃窗 |
 | :---: | :---: |
 | ![南校门3D文字匾额](previews/ingame_p4_south_gate.png) | ![校训石与主楼南立面](previews/ingame_p4_motto_main.png) |
 
-| 田径场红白跑道、15 片篮球场与 13 片网球场全景 | 主楼 B1 双创基地（4,012 格土石清空 + 93 盏照明） |
+| 阳光广场太阳光芒拼花地坪、圆弧柱廊与主楼全景 | 田径场红白跑道、15 片篮球场与 13 片网球场全景 |
 | :---: | :---: |
-| ![田径场与篮网球场全景](previews/ingame_p4_athletics.png) | ![主楼B1双创基地](previews/ingame_p4_main_b1.png) |
+| ![阳光广场与主楼全景](previews/ingame_15x_plaza_fixed_overview.png) | ![田径场与篮网球场全景](previews/ingame_p4_athletics.png) |
 
-### 阶段 3 收官新增：1–14 公寓（1F–12F 电梯与可睡觉寝室）、球类馆、快递驿站、创业园与实验室
-
-| 十四公寓 A 栋 2F 双梯互动电梯厅（1F–12F 全暗藏） | 十四公寓 A 栋高层精装寝室（4 张可睡觉床铺 + 书桌台灯） |
+| 图书馆西侧主入口正立面 | 金海滩与小石岛湾落日 |
 | :---: | :---: |
-| ![十四公寓互动电梯厅](previews/ingame_s3_dorm14a_elev.png) | ![十四公寓精装寝室](previews/ingame_s3_dorm14a_room.png) |
+| ![图书馆西立面](previews/ingame_15x_clean_library.png) | ![金海滩与小石岛湾落日](previews/ingame_angle_coast.png) |
 
-| 综合球类馆 1F（32 张蓝面乒乓球台 + 3D 球拍） | 快递驿站 1F（多规格纸箱包裹货架 + 三排荧光灯管） |
-| :---: | :---: |
-| ![综合球类馆乒乓球厅](previews/ingame_s3_ball_hall.png) | ![快递驿站包裹货架](previews/ingame_s3_express.png) |
+<details>
+<summary>展开查看更多室外建筑视角（3 张）</summary>
 
-| 创新创业园北楼 1F 路演创客厅（笔记本矩阵 + 咖啡杯） | 特种陶瓷实验室 1F（实验操作台 + 书架 + 工业吊扇） |
-| :---: | :---: |
-| ![创新创业园北楼创客厅](previews/ingame_s3_maker_north.png) | ![特种陶瓷实验室](previews/ingame_s3_ceramic_lab.png) |
+| 主楼（H 楼）正面与弧形阶梯 | 探海楼东南 3/4 全景 | 南校门正面与研学楼穹顶 |
+| :---: | :---: | :---: |
+| ![主楼正面与整平广场](previews/ingame_15x_plaza_fixed_closeup.png) | ![探海楼](previews/ingame_15x_clean_tanhai.png) | ![南校门正面与研学楼穹顶](previews/ingame_15x_clean_south_gate.png) |
 
-| 拖曳水池与综合水池实验室（高棚照明 + 巨型水池倒影） |
-| :---: |
-| ![拖曳水池实验室](previews/ingame_s3_towing_lab.png) |
-
-### 阶段 2 成果：教学楼群、三大食堂、蜗窝咖啡、校史馆与研学楼
-
-| 宁学楼（N 楼）2F 东厅全暗藏互动电梯厅 | 明学楼（M 楼）2F 阶梯大教室（黑板 + 讲台 + 课桌矩阵） |
-| :---: | :---: |
-| ![宁学楼互动电梯厅](previews/ingame_s2_ningxue_elev.png) | ![明学楼阶梯教室](previews/ingame_s2_mingxue_class.png) |
-
-| 功学楼（G 楼）2F 酒红大报告厅（324 软座 + 靛蓝帘） | 学子餐厅 1F 双排可走自动扶梯与主入口大厅 |
-| :---: | :---: |
-| ![功学楼大报告厅](previews/ingame_s2_gongxue_aud.png) | ![学子餐厅自动扶梯](previews/ingame_s2_xuezi_escalator.png) |
-
-| 学子餐厅 1F 大理石热菜明档、叠盘与读卡器 | 蜗窝咖啡 1F 意式咖啡机吧台、咖啡席与吊灯 |
-| :---: | :---: |
-| ![学子餐厅热菜明档](previews/ingame_s2_xuezi_dining.png) | ![蜗窝咖啡吧台](previews/ingame_s2_wowo_cafe.png) |
-
-| 校史馆 1F 百年展廊（玻璃文献柜 + 高清展板） | 研学楼（1 号楼）2F 北侧双梯互动电梯厅 |
-| :---: | :---: |
-| ![校史馆展廊](previews/ingame_s2_museum.png) | ![研学楼双梯大厅](previews/ingame_s2_yanxue_elev.png) |
-
-### 阶段 1 旗舰室内精装（图书馆 & 主楼 H 楼）
-
-| 图书馆 3F–5F 挑高中庭与 4 格宽中庭横梯 | 图书馆 2F 双部互动电梯厅（6 格层高） |
-| :---: | :---: |
-| ![1.5x 图书馆挑高中庭](previews/ingame_15x_lib_atrium.png) | ![1.5x 图书馆互动电梯厅](previews/ingame_15x_lib_elev.png) |
-
-| 图书馆 3F 开架书库与阅览自习区（5 格净高） | 主楼 1F–2F 11 格通高大堂与暗藏电梯柱 |
-| :---: | :---: |
-| ![1.5x 图书馆阅览区](previews/ingame_15x_lib_reading.png) | ![1.5x 主楼通高大堂](previews/ingame_15x_main_lobby.png) |
-
-| 主楼 4F 13 格挑高红色大礼堂（含两侧 5F 挑台） | 主楼东翼 2F 双部互动电梯厅 |
-| :---: | :---: |
-| ![1.5x 主楼大礼堂](previews/ingame_15x_main_auditorium.png) | ![1.5x 主楼东翼电梯厅](previews/ingame_15x_main_elev.png) |
-
-### 室外校园全景（v1.1.1 外立面净化 + 广场整平）
-
-| 阳光广场太阳光芒拼花地坪、圆弧柱廊与主楼全景 | 主楼（H 楼）正面、平齐横道、停车坪与弧形阶梯 |
-| :---: | :---: |
-| ![1.5x 阳光广场与主楼全景](previews/ingame_15x_plaza_fixed_overview.png) | ![1.5x 主楼正面与整平广场](previews/ingame_15x_plaza_fixed_closeup.png) |
-
-| 图书馆西侧主入口正立面（净化后） | 探海楼东南 3/4 全景（净化后） |
-| :---: | :---: |
-| ![1.5x 图书馆西立面](previews/ingame_15x_clean_library.png) | ![1.5x 探海楼](previews/ingame_15x_clean_tanhai.png) |
-
-| 南校门正面与研学楼穹顶（净化后） | 金海滩与小石岛湾落日 |
-| :---: | :---: |
-| ![1.5x 南校门正面](previews/ingame_15x_clean_south_gate.png) | ![威海海滨落日](previews/ingame_angle_coast.png) |
+</details>
 
 ---
 
+<a id="interior"></a>
+
+## 旗舰室内精装与校园生活
+
+全校 55 栋室内建筑均完成分层建模与家具陈设，覆盖图书馆、主楼、教学楼群、三大食堂、1–14 号公寓、球类馆、快递驿站、创业园与专业实验室。
+
+| 图书馆 3F–5F 挑高中庭与 4 格宽中庭横梯 | 主楼 4F 13 格挑高红色大礼堂（含两侧 5F 挑台） |
+| :---: | :---: |
+| ![图书馆挑高中庭](previews/ingame_15x_lib_atrium.png) | ![主楼大礼堂](previews/ingame_15x_main_auditorium.png) |
+
+| 明学楼（M 楼）2F 阶梯大教室（黑板 + 讲台 + 课桌矩阵） | 学子餐厅 1F 双排可走自动扶梯与主入口大厅 |
+| :---: | :---: |
+| ![明学楼阶梯教室](previews/ingame_s2_mingxue_class.png) | ![学子餐厅自动扶梯](previews/ingame_s2_xuezi_escalator.png) |
+
+| 十四公寓 A 栋高层精装寝室（4 张可睡觉床铺 + 书桌台灯） | 蜗窝咖啡 1F 意式咖啡机吧台、咖啡席与吊灯 |
+| :---: | :---: |
+| ![十四公寓精装寝室](previews/ingame_s3_dorm14a_room.png) | ![蜗窝咖啡吧台](previews/ingame_s2_wowo_cafe.png) |
+
+<details>
+<summary>展开查看全部其余室内场景细节（16 张：电梯厅 · 礼堂 · 食堂 · 校史馆 · 球类馆 · 实验室等）</summary>
+
+| 图书馆 3F 开架书库与阅览自习区（5 格净高） | 图书馆 2F 双部互动电梯厅（6 格层高） |
+| :---: | :---: |
+| ![图书馆阅览区](previews/ingame_15x_lib_reading.png) | ![图书馆互动电梯厅](previews/ingame_15x_lib_elev.png) |
+
+| 主楼 1F–2F 11 格通高大堂与暗藏电梯柱 | 主楼东翼 2F 双部互动电梯厅 |
+| :---: | :---: |
+| ![主楼通高大堂](previews/ingame_15x_main_lobby.png) | ![主楼东翼电梯厅](previews/ingame_15x_main_elev.png) |
+
+| 主楼 B1 双创基地（4,012 格土石清空 + 93 盏照明） | 功学楼（G 楼）2F 酒红大报告厅（324 软座 + 靛蓝帘） |
+| :---: | :---: |
+| ![主楼B1双创基地](previews/ingame_p4_main_b1.png) | ![功学楼大报告厅](previews/ingame_s2_gongxue_aud.png) |
+
+| 宁学楼（N 楼）2F 东厅全暗藏互动电梯厅 | 研学楼（1 号楼）2F 北侧双梯互动电梯厅 |
+| :---: | :---: |
+| ![宁学楼互动电梯厅](previews/ingame_s2_ningxue_elev.png) | ![研学楼双梯大厅](previews/ingame_s2_yanxue_elev.png) |
+
+| 十四公寓 A 栋 2F 双梯互动电梯厅（1F–12F 全暗藏） | 学子餐厅 1F 大理石热菜明档、叠盘与读卡器 |
+| :---: | :---: |
+| ![十四公寓互动电梯厅](previews/ingame_s3_dorm14a_elev.png) | ![学子餐厅热菜明档](previews/ingame_s2_xuezi_dining.png) |
+
+| 校史馆 1F 百年展廊（玻璃文献柜 + 高清展板） | 综合球类馆 1F（32 张蓝面乒乓球台 + 3D 球拍） |
+| :---: | :---: |
+| ![校史馆展廊](previews/ingame_s2_museum.png) | ![综合球类馆乒乓球厅](previews/ingame_s3_ball_hall.png) |
+
+| 快递驿站 1F（多规格纸箱包裹货架 + 三排荧光灯管） | 创新创业园北楼 1F 路演创客厅（笔记本矩阵 + 咖啡杯） |
+| :---: | :---: |
+| ![快递驿站包裹货架](previews/ingame_s3_express.png) | ![创新创业园北楼创客厅](previews/ingame_s3_maker_north.png) |
+
+| 特种陶瓷实验室 1F（实验操作台 + 书架 + 工业吊扇） | 拖曳水池与综合水池实验室（高棚照明 + 巨型水池倒影） |
+| :---: | :---: |
+| ![特种陶瓷实验室](previews/ingame_s3_ceramic_lab.png) | ![拖曳水池实验室](previews/ingame_s3_towing_lab.png) |
+
+</details>
+
+---
+
+<a id="install"></a>
+
 ## 安装与游玩指南
 
-### 1. 基础环境
+### 1. 基础环境要求
 - **Minecraft 版本**：`1.21.1`
 - **加载器**：`Fabric Loader`（实测 `0.20.1`，`0.16+` 均可）
-- **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距建议 `6G`）
+- **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距或开启远视距建议 `6G`）
 
-### 2. 安装存档与地标
-1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`。
+### 2. 安装存档与 36 个校园地标
+1. 前往 [Releases (v2.0.5)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`。
 2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
-3. 出生点位于 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
-4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_15x_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图（按 `M` 键）里看到预置的 **36 个 1.5:1 威海校区地标传送点**。
+3. 进入存档默认出生在 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
+4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_36.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
 
 ### 3. 互动电梯与宿舍玩法（纯原版命令方块，无需额外 Mod）
-- 全校 **11 栋高层与公共建筑（12 组电梯厅）** 均设有玻璃滑动门互动电梯：**图书馆（1F–5F）**、**主楼东翼（1F–5F + B1）**、**宁学楼东厅（1F–5F）**、**研学楼北/南双梯（1F–5F）**、**学子餐厅南侧客梯（1F–4F）**、**十三公寓 A/B 栋（1F–12F）**、**十四公寓 A/B/C 栋（1F–12F）** 与 **天雅苑宾馆（1F–2F）**，主楼 1F 通高大堂右侧立柱亦设有快捷选层按钮（所有命令方块完全隐藏在深石墙体内）：
-  - **中间石质按钮**：弹出彩色聊天框选层菜单（高层 12 层自动 4 列排布，带铃声），点击任意楼层即可直达；
-  - **两侧木质按钮**：直接一键 **▲ 上一层 / ▼ 下一层**（动作栏显示到达楼层）；
-  - **宿舍与宾馆**：全校 1–14 公寓、留学生公寓与天雅苑宾馆的全部 **453 张床铺**（含上床下桌 + 新增 103 组床侧橡木踏步）均 100% 净空畅通，支持真正右键入睡跳过夜晚。
+- 全校 **11 栋高层与公共建筑（12 组电梯厅）** 配备玻璃滑动门互动电梯（所有命令方块完全隐藏在墙体内）：
+  - **覆盖楼宇**：图书馆（1F–5F）、主楼东翼（B1 / 1F–5F，1F 通高大堂右侧立柱另设快捷选层按钮）、宁学楼东厅（1F–5F）、研学楼北/南双梯（1F–5F）、学子餐厅南侧客梯（1F–4F）、十三公寓 A/B 栋（1F–12F）、十四公寓 A/B/C 栋（1F–12F）、天雅苑宾馆（1F–2F）。
+  - **操作方式**：点击 **中间石质按钮** 弹出彩色聊天框选层菜单（12 层自动 4 列排布，附带到达提示音）；点击 **两侧木质按钮** 一键 **▲ 上一层 / ▼ 下一层**。
+- **宿舍与宾馆入睡**：全校 1–14 公寓、留学生公寓与天雅苑宾馆的全部 **453 张床铺**（含上床下桌与 103 组床侧橡木踏步）均 100% 净空畅通，夜晚可直接右键入睡跳过黑夜。
 
-### 4. Mod 清单
+<a id="mods"></a>
 
-#### 必装 Mod（缺少会导致建筑/道路/室内家具方块缺失或无法进入）
+### 4. Mod 清单与内置资源包
+
+#### 必装 Mod（缺少会导致建筑、道路与室内家具方块缺失或无法进入）
 | Mod | 实测版本 | 说明 |
 | :--- | :--- | :--- |
-| **Yuushya Townscape（方块小镇）** | `2.3.0` (`yuushya-1.21.0-fabric-2.3.0.jar`) | **核心必装**，全图 740 万+ 现代建筑幕墙、沥青道路、标线、路灯与室内家具方块 |
+| **Yuushya Townscape（方块小镇）** | `2.3.0` (`yuushya-1.21.0-fabric-2.3.0.jar`) | **核心必装**，提供全图 740 万+ 现代幕墙、沥青道路、标线、路灯与室内家具方块 |
 | **Architectury API** | `13.0.12` (`architectury-13.0.12-fabric.jar`) | Yuushya 必装前置 |
 | **Fabric API** | `0.116.19+1.21.1` (`fabric-api-0.116.19+1.21.1.jar`) | Fabric 必装前置 |
 
-#### 强烈推荐 Mod（连接材质 / 高帧率 / 光影 / 校园导航）
+#### 强烈推荐 Mod（连接材质 / 高帧率 / 光影 / 全图远视距 / 校园导航）
 | Mod | 实测版本 | 说明 |
 | :--- | :--- | :--- |
 | **Yuushya Modelling** | `2.2.0` | 方块小镇配套微调建模模组 |
 | **Continuity** | `3.0.0+1.21` | 连接纹理（CTM）与玻璃无缝拼接 |
 | **Sodium** | `0.6.13+mc1.21.1` | 渲染引擎加速，大视距流畅游览全校区 |
 | **Iris Shaders** | `1.8.8+mc1.21.1` | 光影加载器（推荐搭配 `Complementary Unbound`） |
+| **Distant Horizons** | `2.4.5-b` | *（可选推荐）* 远视距 LOD 渲染，支持同款 320 区块全校山海航拍视野（建议生成模式设为 `PRE_EXISTING_ONLY`） |
 | **Lithium** | `0.15.4+mc1.21.1` | 逻辑与区块加载优化 |
-| **FerriteCore** | `7.0.3` | 降低大视距与多方块模型内存占用 |
-| **Xaero's Minimap** | `26.6.0` | 小地图与 36 个校园地标路径点 |
-| **Xaero's World Map** | `1.47.0` | 全屏航拍大地图（按 `M` 键查看整座校区） |
+| **FerriteCore** | `7.0.3` | 显著降低大视距与多方块模型内存占用 |
+| **Xaero's Minimap** | `26.6.0` | 小地图与 36 个预置校园地标路径点 |
+| **Xaero's World Map** | `1.47.0` | 全屏航拍大地图（按 `M` 键浏览整座校区） |
 
 #### 推荐开启的内置资源包
-进入游戏「选项 → 资源包」，确保启用以下内置包以获得完整的连接材质效果：
+进入游戏「**选项 → 资源包**」，确认启用以下 4 个内置包以获得完整的连接材质与透明玻璃表现：
 - `continuity:default`
 - `continuity:glass_pane_culling_fix`
 - `yuushya:ctm_support`
@@ -139,34 +210,41 @@
 
 ---
 
-## 校园主要地标坐标（1.5:1 版 · 可直接 `/tp x y z`）
+<a id="teleport"></a>
 
-- **南校门（出生点）**：`0 72 549`
-- **哈工大星雕塑（哈工大路南端）**：`8 72 1122`
-- **校训石（规格严格 功夫到家）**：`0 70 340`
-- **阳光广场**：`0 72 134`
-- **主楼（H 楼）1F 通高大堂**：`0 82 5`（B1 双创基地：`0 76 -12` · 4F 大礼堂：`0 99 -50` · 东翼电梯：`68 87 -18`）
-- **安学楼（A 楼）1F 门厅**：`117 82 -83`
-- **图书馆 2F 门厅与电梯厅**：`-415 108 -1090`（3F 挑高中庭：`-398 114 -1103`）
-- **日湖 / 月湖与红顶小屋**：`106 72 203` / `-140 72 192`
-- **田径体育场**：`-398 72 217`
-- **探海楼**：`-586 105 -1196`
-- **研学楼（1 号楼）与研究院**：`234 77 486` / `352 77 486`
-- **功学楼（G 楼）/ 明学楼（M 楼）**：`-262 75 27` / `-398 73 37`
-- **宁学楼（N 楼）**：`-526 91 -904`
-- **学子餐厅 / 学苑餐厅 / 天雅轩餐厅**：`-398 87 -597` / `-266 86 -360` / `99 112 -729`
-- **金海滩与小石岛防波堤**：`-1440 65 -240` / `-1387 65 -1235`
-- **十四公寓 A 栋（2F 互动电梯厅 / 12F 精装寝室）**：`276 142 -800` / `254 191 -811`
-- **综合球类馆（1F 乒乓球厅）**：`-268 105 -919`
-- **快递驿站（1F 包裹货架区）**：`-291 90 -575`
-- **创新创业园北楼（1F 路演创客厅）**：`-905 77 -616`
-- **特种陶瓷实验室 / 拖曳水池实验室**：`-205 90 -385` / `237 75 316`
+## 校园主要地标坐标（1.5:1 版）
+
+> 可直接在游戏聊天框粘贴 `/tp` 命令瞬移至各核心打卡点，或配合 Xaero 地标包一键传送。
+
+| 分区 | 地标名称 | 传送指令 | 亮点说明 |
+| :--- | :--- | :--- | :--- |
+| **中轴地标** | 南校门（出生点） | `/tp 0 72 549` | 3D 金色校名匾额、正北中轴大道起点 |
+| **中轴地标** | 哈工大星雕塑 | `/tp 8 72 1122` | 哈工大路南端标志雕塑与 3D 匾额 |
+| **中轴地标** | 校训石 | `/tp 0 70 340` | 《规格严格 功夫到家》校训石与中轴林荫道 |
+| **中轴地标** | 阳光广场 | `/tp 0 72 134` | 太阳光芒拼花地坪、圆弧柱廊 |
+| **中轴地标** | 日湖 / 月湖与红顶小屋 | `/tp 106 72 203` · `/tp -140 72 192` | 中轴两侧标志性景观湖 |
+| **中轴地标** | 主楼（H 楼）1F 通高大堂 | `/tp 0 82 5` | B1 双创 `0 76 -12` · 4F 礼堂 `0 99 -50` · 东翼电梯 `68 87 -18` |
+| **教学科研** | 图书馆 2F 门厅与电梯厅 | `/tp -415 108 -1090` | 3F–5F 挑高中庭 `-398 114 -1103` |
+| **教学科研** | 研学楼（1 号楼）与研究院 | `/tp 234 77 486` · `/tp 352 77 486` | 标志性白色大穹顶与南北双梯 |
+| **教学科研** | 安学楼（A 楼）1F 门厅 | `/tp 117 82 -83` | 东侧核心教学楼 |
+| **教学科研** | 功学楼（G 楼）/ 明学楼（M 楼） | `/tp -262 75 27` · `/tp -398 73 37` | 324 座酒红大报告厅 · 阶梯大教室 |
+| **教学科研** | 宁学楼（N 楼）/ 探海楼 | `/tp -526 91 -904` · `/tp -586 105 -1196` | 东厅互动电梯 · 海洋学院地标建筑 |
+| **教学科研** | 特种陶瓷 / 拖曳水池实验室 | `/tp -205 90 -385` · `/tp 237 75 316` | 工业吊扇实验台 · 巨型试验水池 |
+| **运动双创** | 田径体育场 | `/tp -398 72 217` | 红白跑道、邻接 15 片篮球场与 13 片网球场 |
+| **运动双创** | 综合球类馆（1F 乒乓球厅） | `/tp -268 105 -919` | 32 张蓝面乒乓球台与 3D 球拍 |
+| **运动双创** | 创新创业园北楼（1F 创客厅） | `/tp -905 77 -616` | 路演创客空间与共享工位 |
+| **校园生活** | 学子 / 学苑 / 天雅轩餐厅 | `/tp -398 87 -597` · `/tp -266 86 -360` · `/tp 99 112 -729` | 双排自动扶梯、大理石热菜明档 |
+| **校园生活** | 十四公寓 A 栋（2F 电梯 / 12F 寝室） | `/tp 276 142 -800` · `/tp 254 191 -811` | 1F–12F 互动电梯、山顶海景可入睡寝室 |
+| **校园生活** | 快递驿站（1F 包裹货架区） | `/tp -291 90 -575` | 多规格包裹货架与三排荧光灯管 |
+| **山海风光** | 金海滩与小石岛防波堤 | `/tp -1440 65 -240` · `/tp -1387 65 -1235` | 威海黄金海岸线、小石岛湾与落日视角 |
 
 ---
 
+<a id="acknowledgements"></a>
+
 ## 鸣谢（Acknowledgements）
 
-本存档的校园地形、建筑还原与 Minecraft 实机渲染离不开以下上游项目与创作者的贡献，在此致以诚挚感谢：
+本存档的校园地形、建筑还原与 Minecraft 实机渲染离不开以下上游项目与开源创作者的贡献，在此致以诚挚感谢：
 
 ### 上游校园模型与参考资料
 - [**山海之间 · 哈尔滨工业大学（威海） — `zimingz2004/hitwh-campus-film`**](https://github.com/zimingz2004/hitwh-campus-film)：哈工大（威海）三维校园重建基础场景原项目（奶蛙物语的校园场景上游），为全校地形、建筑群与海岸地貌奠定了核心模型基础。
@@ -177,7 +255,7 @@
 ### Minecraft 模组与开源生态
 - **Yuushya 方块小镇（Yuushya Townscape & Modelling）**：[官网](https://yuushya.com/townscape/) · [源码仓库](https://gitee.com/yuushyatownscape/yuushya-townscape) · [MCMOD 百科](https://www.mcmod.cn/class/4656.html) — 提供丰富的现代建筑、道路标线、路灯与室内外精细方块。
 - **Fabric 与前置库**：[`FabricMC/fabric`](https://github.com/FabricMC/fabric)（Fabric API）、[`architectury/architectury-api`](https://github.com/architectury/architectury-api)（Architectury API）。
-- **渲染、连接纹理与性能优化**：[`CaffeineMC/sodium`](https://github.com/CaffeineMC/sodium)（Sodium）、[`CaffeineMC/lithium-fabric`](https://github.com/CaffeineMC/lithium-fabric)（Lithium）、[`IrisShaders/Iris`](https://github.com/IrisShaders/Iris)（Iris Shaders）、[`PepperCode1/Continuity`](https://github.com/PepperCode1/Continuity)（Continuity）、[`malte0811/FerriteCore`](https://github.com/malte0811/FerriteCore)（FerriteCore）。
+- **渲染、远视距与性能优化**：[`CaffeineMC/sodium`](https://github.com/CaffeineMC/sodium)（Sodium）、[`CaffeineMC/lithium-fabric`](https://github.com/CaffeineMC/lithium-fabric)（Lithium）、[`IrisShaders/Iris`](https://github.com/IrisShaders/Iris)（Iris Shaders）、[Distant Horizons](https://gitlab.com/jeseibel/distant-horizons)（全图 320 区块远视距航拍渲染）、[`PepperCode1/Continuity`](https://github.com/PepperCode1/Continuity)（Continuity）、[`malte0811/FerriteCore`](https://github.com/malte0811/FerriteCore)（FerriteCore）。
 - **校园地图导航与光影展示**：[Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) & [Xaero's World Map](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)，以及用于实机预览图渲染的 Complementary Unbound 光影包。
 
 ---
