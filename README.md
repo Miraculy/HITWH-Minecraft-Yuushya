@@ -4,13 +4,13 @@
 
 本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）校园地图存档。
 
-自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并完成 **外立面配色净化降噪与阳光广场/主楼前广场整平**（`v1.1.1`）。里程碑版本 **`v2.0.0`** 正式完成 **全校全部 55 栋带室内建模建筑（100%）的深度精装收官**：累计装配 **15,660 组 Yuushya 2.3.0 真 3D 语义家具与设施**（含 **453 张可实际右键入睡的学生/宾馆床铺**、**132 台公寓洗衣机/烘干机**、**32 张综合球类馆蓝面乒乓球台**、**快递驿站多规格包裹货架**与全校 **2,638 扇可开关房门**）、**7,147 处贴顶灯具与隐形补光**、**78 处玻璃正门与 267 段顺滑楼梯**、**学子餐厅双排可走自动扶梯**，以及 **11 栋建筑 12 组共 500 个全暗藏式命令方块互动电梯**（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
+自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并完成 **外立面配色净化降噪与阳光广场/主楼前广场整平**（`v1.1.1`）。里程碑版本 **`v2.0.0` / `v2.0.1`** 正式完成 **全校全部 55 栋带室内建模建筑（100%）的深度精装收官**，并在 `v2.0.1` 中全面修正了全校 5,400+ 张配套桌椅、电脑显示器、路演笔记本与靠墙沙发的朝向：累计装配 **15,660 组 Yuushya 2.3.0 真 3D 语义家具与设施**（含 **453 张可实际右键入睡的学生/宾馆床铺**、**132 台公寓洗衣机/烘干机**、**32 张综合球类馆蓝面乒乓球台**、**快递驿站多规格包裹货架**与全校 **2,638 扇可开关房门**）、**7,147 处贴顶灯具与隐形补光**、**78 处玻璃正门与 267 段顺滑楼梯**、**学子餐厅双排可走自动扶梯**，以及 **11 栋建筑 12 组共 500 个全暗藏式命令方块互动电梯**（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
 
-> **最新存档下载**：请前往 **[Releases (`v2.0.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v2.0.0_MC1.21.1_Yuushya.zip`（34 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
+> **最新存档下载**：请前往 **[Releases (`v2.0.1`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v2.0.1_MC1.21.1_Yuushya.zip`（34 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
 
 ---
 
-## 实机光影截图预览（v2.0.0 · 全校 55 栋 100% 室内精装收官版）
+## 实机光影截图预览（v2.0.1 · 全校 55 栋 100% 室内精装 & 桌椅朝向修正版）
 
 > 以下均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下实机渲染拍摄。
 
@@ -88,7 +88,7 @@
 - **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距建议 `6G`）
 
 ### 2. 安装存档与地标
-1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v2.0.0_MC1.21.1_Yuushya.zip`。
+1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v2.0.1_MC1.21.1_Yuushya.zip`。
 2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
 3. 出生点位于 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
 4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_15x_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图（按 `M` 键）里看到预置的 **36 个 1.5:1 威海校区地标传送点**。
