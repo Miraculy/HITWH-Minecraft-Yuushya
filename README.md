@@ -4,13 +4,13 @@
 
 本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）校园地图存档。
 
-自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并率先完成 **图书馆（1F–5F）** 与 **主楼（H 楼，B1–5F）** 的室内精装与纯原版命令方块互动电梯（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
+自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并率先完成 **图书馆（1F–5F）** 与 **主楼（H 楼，B1–5F）** 的室内精装与纯原版命令方块互动电梯。最新 **`v1.1.1`** 进一步完成了 **全校建筑外立面配色净化降噪**（精简至 29 种纯净主材、37 张墙面贴图烘焙降噪与窗格统一反射玻璃化）以及 **阳光广场太阳光芒地坪与主楼前广场/横道/弧形阶梯整平修复**（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
 
-> **最新存档下载**：请前往 **[Releases (`v1.1.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v1.1.0_MC1.21.1_Yuushya.zip`（42.3 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
+> **最新存档下载**：请前往 **[Releases (`v1.1.1`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v1.1.1_MC1.21.1_Yuushya.zip`（28.6 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
 
 ---
 
-## 实机光影截图预览（v1.1.0 · 1.5:1 精装版）
+## 实机光影截图预览（v1.1.1 · 1.5:1 精装净化版）
 
 > 以下均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下实机渲染拍摄。
 
@@ -28,19 +28,19 @@
 | :---: | :---: |
 | ![1.5x 主楼大礼堂](previews/ingame_15x_main_auditorium.png) | ![1.5x 主楼东翼电梯厅](previews/ingame_15x_main_elev.png) |
 
-### 室外校园全景
+### 室外校园全景（v1.1.1 外立面净化 + 广场整平）
 
-| 1.5:1 阳光广场圆弧柱廊、日月湖与主楼 | 南校门正面与研学楼穹顶 |
+| 阳光广场太阳光芒拼花地坪、圆弧柱廊与主楼全景 | 主楼（H 楼）正面、平齐横道、停车坪与弧形阶梯 |
 | :---: | :---: |
-| ![1.5x 室外阳光广场与主楼](previews/ingame_15x_exterior_main.png) | ![南校门正面](previews/ingame_angle_south_gate.png) |
+| ![1.5x 阳光广场与主楼全景](previews/ingame_15x_plaza_fixed_overview.png) | ![1.5x 主楼正面与整平广场](previews/ingame_15x_plaza_fixed_closeup.png) |
 
-| 田径体育场与明学楼俯瞰 | 图书馆西侧主入口正立面 |
+| 图书馆西侧主入口正立面（净化后） | 探海楼东南 3/4 全景（净化后） |
 | :---: | :---: |
-| ![田径体育场](previews/ingame_angle_stadium.png) | ![图书馆西侧](previews/ingame_lib_west.png) |
+| ![1.5x 图书馆西立面](previews/ingame_15x_clean_library.png) | ![1.5x 探海楼](previews/ingame_15x_clean_tanhai.png) |
 
-| 探海楼（北校区） | 金海滩与小石岛湾落日 |
+| 南校门正面与研学楼穹顶（净化后） | 金海滩与小石岛湾落日 |
 | :---: | :---: |
-| ![探海楼](previews/ingame_tanhai.png) | ![威海海滨落日](previews/ingame_angle_coast.png) |
+| ![1.5x 南校门正面](previews/ingame_15x_clean_south_gate.png) | ![威海海滨落日](previews/ingame_angle_coast.png) |
 
 ---
 
@@ -52,7 +52,7 @@
 - **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距建议 `6G`）
 
 ### 2. 安装存档与地标
-1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v1.1.0_MC1.21.1_Yuushya.zip`。
+1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v1.1.1_MC1.21.1_Yuushya.zip`。
 2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
 3. 出生点位于 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
 4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_15x_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图（按 `M` 键）里看到预置的 **36 个 1.5:1 威海校区地标传送点**。
@@ -67,7 +67,7 @@
 #### 必装 Mod（缺少会导致建筑/道路/室内家具方块缺失或无法进入）
 | Mod | 实测版本 | 说明 |
 | :--- | :--- | :--- |
-| **Yuushya Townscape（方块小镇）** | `2.3.0` (`yuushya-1.21.0-fabric-2.3.0.jar`) | **核心必装**，全图 719 万+ 现代建筑幕墙、沥青道路、标线、路灯与室内家具方块 |
+| **Yuushya Townscape（方块小镇）** | `2.3.0` (`yuushya-1.21.0-fabric-2.3.0.jar`) | **核心必装**，全图 740 万+ 现代建筑幕墙、沥青道路、标线、路灯与室内家具方块 |
 | **Architectury API** | `13.0.12` (`architectury-13.0.12-fabric.jar`) | Yuushya 必装前置 |
 | **Fabric API** | `0.116.19+1.21.1` (`fabric-api-0.116.19+1.21.1.jar`) | Fabric 必装前置 |
 
