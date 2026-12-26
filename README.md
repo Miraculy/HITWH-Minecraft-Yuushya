@@ -4,17 +4,35 @@
 
 本存档基于 [**山海之间 · 哈尔滨工业大学（威海） (`zimingz2004/hitwh-campus-film`)**](https://github.com/zimingz2004/hitwh-campus-film) 与 [**哈威奶蛙物语 (`Pakaqiu007/hitwh-milkfrog`)**](https://github.com/Pakaqiu007/hitwh-milkfrog) 的公制校园三维模型，参考公开校园资料 [**`Excapesx/hitwh-campus-materials`**](https://github.com/Excapesx/hitwh-campus-materials)，结合 **Yuushya 方块小镇（Yuushya Townscape 2.3.0）** 模组制作的 **Minecraft 1.21.1 (Fabric)** 哈尔滨工业大学（威海）校园地图存档。
 
-自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并率先完成 **图书馆（1F–5F）** 与 **主楼（H 楼，B1–5F）** 的室内精装与纯原版命令方块互动电梯。最新 **`v1.1.1`** 进一步完成了 **全校建筑外立面配色净化降噪**（精简至 29 种纯净主材、37 张墙面贴图烘焙降噪与窗格统一反射玻璃化）以及 **阳光广场太阳光芒地坪与主楼前广场/横道/弧形阶梯整平修复**（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
+自 **`v1.1.0`** 起，全图正式升级为 **1.5:1 等比例黄金建筑尺度**：室外轮廓比例 100% 精准不变形且细节更锐利，同时将室内标准层净高提升至 **4 ~ 6 格**，并完成 **外立面配色净化降噪与阳光广场/主楼前广场整平**（`v1.1.1`）。最新 **`v1.2.0`** 完成 **阶段 2 全校 18 栋核心公共/教学/餐饮/展馆建筑室内精装**：累计覆盖 **20 栋建筑**、**9,796 组 Yuushya 2.3.0 语义 3D 家具**、**2,874 处贴顶灯具与隐形补光**、**25 处玻璃正门与 80 段顺滑楼梯**、**学子餐厅双排可走自动扶梯**，以及 **5 栋建筑共 152 个全暗藏式命令方块互动电梯**（原 1:1 初始版仍在 [`v1.0.0`](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0) 保留）。
 
-> **最新存档下载**：请前往 **[Releases (`v1.1.1`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v1.1.1_MC1.21.1_Yuushya.zip`（28.6 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
+> **最新存档下载**：请前往 **[Releases (`v1.2.0`)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest)** 下载 `HITWH_Campus_15x_v1.2.0_MC1.21.1_Yuushya.zip`（31 MB）及配套 1.5:1 地标包 `HITWH_Xaero_Waypoints_15x_36.zip`。
 
 ---
 
-## 实机光影截图预览（v1.1.1 · 1.5:1 精装净化版）
+## 实机光影截图预览（v1.2.0 · 阶段 2 全校核心建筑室内精装版）
 
 > 以下均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下实机渲染拍摄。
 
-### 室内精装与互动电梯（图书馆 & 主楼 H 楼）
+### 阶段 2 新增：教学楼群、三大食堂、蜗窝咖啡、校史馆与研学楼
+
+| 宁学楼（N 楼）2F 东厅全暗藏互动电梯厅 | 明学楼（M 楼）2F 阶梯大教室（黑板 + 讲台 + 课桌矩阵） |
+| :---: | :---: |
+| ![宁学楼互动电梯厅](previews/ingame_s2_ningxue_elev.png) | ![明学楼阶梯教室](previews/ingame_s2_mingxue_class.png) |
+
+| 功学楼（G 楼）2F 酒红大报告厅（324 软座 + 靛蓝帘） | 学子餐厅 1F 双排可走自动扶梯与主入口大厅 |
+| :---: | :---: |
+| ![功学楼大报告厅](previews/ingame_s2_gongxue_aud.png) | ![学子餐厅自动扶梯](previews/ingame_s2_xuezi_escalator.png) |
+
+| 学子餐厅 1F 大理石热菜明档、叠盘与读卡器 | 蜗窝咖啡 1F 意式咖啡机吧台、咖啡席与吊灯 |
+| :---: | :---: |
+| ![学子餐厅热菜明档](previews/ingame_s2_xuezi_dining.png) | ![蜗窝咖啡吧台](previews/ingame_s2_wowo_cafe.png) |
+
+| 校史馆 1F 百年展廊（玻璃文献柜 + 高清展板） | 研学楼（1 号楼）2F 北侧双梯互动电梯厅 |
+| :---: | :---: |
+| ![校史馆展廊](previews/ingame_s2_museum.png) | ![研学楼双梯大厅](previews/ingame_s2_yanxue_elev.png) |
+
+### 阶段 1 旗舰室内精装（图书馆 & 主楼 H 楼）
 
 | 图书馆 3F–5F 挑高中庭与 4 格宽中庭横梯 | 图书馆 2F 双部互动电梯厅（6 格层高） |
 | :---: | :---: |
@@ -52,13 +70,13 @@
 - **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距建议 `6G`）
 
 ### 2. 安装存档与地标
-1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v1.1.1_MC1.21.1_Yuushya.zip`。
+1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_15x_v1.2.0_MC1.21.1_Yuushya.zip`。
 2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
 3. 出生点位于 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
 4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_15x_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图（按 `M` 键）里看到预置的 **36 个 1.5:1 威海校区地标传送点**。
 
 ### 3. 互动电梯玩法（纯原版命令方块，无需额外 Mod）
-- **图书馆（1F–5F）** 与 **主楼东翼（1F–5F + B1）** 均设有玻璃滑动门双部电梯，主楼 1F 通高大堂右侧立柱亦设有快捷选层按钮（所有命令方块完全隐藏在深石墙体内）：
+- **图书馆（1F–5F）**、**主楼东翼（1F–5F + B1）**、**宁学楼东厅（1F–5F）**、**研学楼北/南双梯（1F–5F）** 与 **学子餐厅南侧客梯（1F–4F）** 均设有玻璃滑动门互动电梯，主楼 1F 通高大堂右侧立柱亦设有快捷选层按钮（所有命令方块完全隐藏在深石墙体内）：
   - **中间石质按钮**：弹出彩色聊天框选层菜单（带铃声），点击任意楼层即可直达；
   - **两侧木质按钮**：直接一键 **▲ 上一层 / ▼ 下一层**（动作栏显示到达楼层）。
 
