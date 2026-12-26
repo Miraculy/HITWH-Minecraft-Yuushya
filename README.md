@@ -6,11 +6,11 @@
 
 本地图以 **1.5:1** 比例还原校园，包含 55 栋有室内空间的建筑。你可以从南校门出发，经过日月湖和阳光广场前往主楼，进入图书馆、教室、食堂和公寓，也可以沿海岸前往金海滩。原 1:1 版保留在 [v1.0.0](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v1.0.0)。
 
-> **[下载 v2.0.4 地图与配套地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.4)**（26 MB · 已通过全图 30,780 区块 12 维度零缺陷自动质检）。本次新增南校门/校训石/哈工大星 3D 高清文字匾额、田径场红白跑道与 28 片篮/网球场真实涂装、主楼南立面透光玻璃窗，并全面修复安学楼 1F 门厅贯通、图书馆 5F 地板缺口与西梯厅台阶、全部 453 张床铺 100% 可入睡净空（含 103 组上铺踏步）及全校房门可通行性。升级前请备份原存档，并同步更新地标包。
+> **[下载 v2.0.5 地图与配套地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5)**（26 MB · 已通过全图 30,780 区块 13 维度零缺陷自动质检）。本次在 `v2.0.4`（南校门/校训石/哈工大星 3D 文字匾额、田径/篮球/网球场真实涂装、主楼透光南窗、453 张 100% 可入睡床铺、安学楼与图书馆动线修通）基础上，全面修复全校 **284 盏路灯朝向**（中轴大道 18 盏全部对称向内悬挑、主干道蓝白路灯消除 90° 偏转、园灯与广场灯按路面铺装精准定向，并将夜间补光移至灯罩正下方）。升级前请备份原存档，并同步更新地标包。
 
 ---
 
-## 实机光影截图预览（v2.0.4 · 可玩性全面修复 & 地标/运动场视觉升级版）
+## 实机光影截图预览（v2.0.5 · 路灯朝向全修 & 地标/运动场/室内可玩性完整版）
 
 > 以下均在 **Minecraft 1.21.1 + Fabric + Yuushya 2.3.0 + Sodium + Iris + Complementary Unbound r5.10.1（32 区块视距）** 环境下实机渲染拍摄。
 
@@ -98,7 +98,7 @@
 - **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距建议 `6G`）
 
 ### 2. 安装存档与地标
-1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.4) 下载 `HITWH_Campus_15x_v2.0.4_MC1.21.1_Yuushya.zip`。
+1. 在 [Releases](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`。
 2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
 3. 出生点位于 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
 4. （可选）从 Release 下载 `HITWH_Xaero_Waypoints_15x_36.zip`，直接解压到实例根目录（`.minecraft/`），即可在 Xaero 小地图/大地图（按 `M` 键）里看到预置的 **36 个 1.5:1 威海校区地标传送点**。
