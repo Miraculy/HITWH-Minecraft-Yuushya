@@ -33,7 +33,12 @@
 <a id="download"></a>
 
 > [!TIP]
-> **立即获取最新版**：前往 [**Releases · v2.0.5**](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`（26 MB）与配套的 36 地标路径点包 `HITWH_Xaero_Waypoints_15x_36.zip`。升级前请备份原有存档并同步更新地标包。
+> **立即获取最新版**：前往 [**Releases · v2.0.5**](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载以下配套文件（后续每个 Release 均会同步附带）：
+> - **地图存档**：`HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`（26 MB）
+> - **一键整合包（推荐）**：`HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.0.5.mrpack`（14 KB · 拖入 PCL2 / HMCL / XMCL / Prism 即可自动安装游戏环境、全部 Mod 与光影，不含地图）
+> - **36 地标包（可选）**：`HITWH_Xaero_Waypoints_15x_36.zip`（2.4 KB）
+>
+> 升级前请备份原有存档，并同步更新地标包。
 
 <details>
 <summary>查看 v2.0.4 ~ v2.0.5 更新亮点</summary>
@@ -160,14 +165,22 @@
 
 ## 安装与游玩指南
 
-### 1. 基础环境要求
+### 1. 环境安装（推荐一键整合包，零手动配 Mod）
+
+#### 方式 A：拖入 `.mrpack` 整合包一键安装（推荐）
+1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.0.5.mrpack`（仅约 14 KB，**不含地图存档**）。
+2. 将该 `.mrpack` 文件**直接拖入 PCL2 / HMCL / XMCL / Prism Launcher / Modrinth App 窗口**并确认安装（需保证电脑已安装 `Java 21`，建议分配 `4G ~ 6G` 内存）。
+3. 启动器会自动联网安装 **Minecraft `1.21.1` + Fabric Loader `0.20.1`**、下方清单中的全部 12 个 Mod、**`Complementary Unbound r5.10.1` 光影**，并自动应用预设配置（简体中文、4 个必开内置连接材质资源包、默认开启光影、Distant Horizons `PRE_EXISTING_ONLY` 远视距防越界配置）。
+
+#### 方式 B：自行配置环境（手动装 Mod）
 - **Minecraft 版本**：`1.21.1`
 - **加载器**：`Fabric Loader`（实测 `0.20.1`，`0.16+` 均可）
 - **Java 版本**：`Java 21`（建议分配内存 `4G ~ 6G`，32 区块大视距或开启远视距建议 `6G`）
+- 按下方 [Mod 清单与内置资源包](#mods) 自行安装对应模组与资源包。
 
 ### 2. 安装存档与 36 个校园地标
-1. 前往 [Releases (v2.0.5)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`。
-2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的 Minecraft 实例 `saves/` 目录中。
+1. 前往最新 [Releases (v2.0.5)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.0.5) 下载地图存档 `HITWH_Campus_15x_v2.0.5_MC1.21.1_Yuushya.zip`。
+2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的整合包实例 `saves/` 目录中。
 3. 进入存档默认出生在 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
 4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_36.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
 
@@ -262,7 +275,7 @@
 
 ## 许可协议（License）
 
-本仓库**仅包含 Minecraft 地图存档、路径点与实机预览图**，采用 [**知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）**](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 发布，完整协议条款见 [LICENSE](LICENSE)：
+本仓库**仅包含 Minecraft 地图存档、路径点、不含第三方 Mod 本体的 `.mrpack` 整合包索引与实机预览图**，采用 [**知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）**](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 发布，完整协议条款见 [LICENSE](LICENSE)：
 
 - **署名（BY）**：转载、分享或二次创作时请注明本仓库及上游项目出处；
 - **非商业性使用（NC）**：严禁将本存档用于任何商业用途或付费倒卖；
