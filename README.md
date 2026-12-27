@@ -4,7 +4,7 @@
 
 **山海之间 · Yuushya 方块小镇实景复刻版**
 
-<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.5.0" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.5.0-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.6.0" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.6.0-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
 
 [快速下载](#download) · [校园生活游览指南](previews/campus-life/README.md) · [全校航拍](#aerial) · [校园风光](#exterior) · [室内精装](#interior) · [安装指南](#install) · [地标传送](#teleport) · [鸣谢](#acknowledgements)
 
@@ -28,21 +28,26 @@
 
 | 地图规模 | 比例与真实地形 | 建筑与可玩交互 | 自动质检与版本 |
 | :---: | :---: | :---: | :---: |
-| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋室内精装建筑**<br/>`12` 组暗藏互动电梯 · `561` 张床铺 | **`v2.5.0`（30.4 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
+| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋全校室内精装建筑**<br/>`12` 组暗藏互动电梯 · `767` 张可睡床铺 | **`v2.6.0`（30.2 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
 
 <a id="download"></a>
 
 > [!TIP]
-> **[下载 v2.5.0 · 专题室内精装与实验室实景](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.5.0)**　[室内游览指南与 17 张实拍](previews/campus-life/README.md)
+> **[下载 v2.6.0 · 全校 55 栋建筑室内精装竣工版](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.6.0)**　[室内游览指南与 17 张实拍](previews/campus-life/README.md)
 >
-> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.5.0/HITWH_Campus_15x_v2.5.0_MC1.21.1_Yuushya.zip)**（30.4 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
-> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.5.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.5.0.mrpack)**（14 KiB）新玩家可用它安装模组和光影，地图需另行下载。
-> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.5.0/HITWH_Xaero_Waypoints_15x_v2.5.0.zip)**（可选）解压至实例根目录，与本版世界目录配套。
+> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.6.0/HITWH_Campus_15x_v2.6.0_MC1.21.1_Yuushya.zip)**（30.2 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
+> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.6.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.6.0.mrpack)**（14 KiB）新玩家可用它安装模组和光影，地图需另行下载。
+> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.6.0/HITWH_Xaero_Waypoints_15x_v2.6.0.zip)**（可选）解压至实例根目录，与本版世界目录配套。
 >
 > **升级前请备份旧世界。** 本版继续使用 `HITWHCampusLife` 目录。请将旧目录移出 `saves/` 后再解压，避免新旧区块混用。
 
 <details>
-<summary>查看 v2.0.4 至 v2.5.0 更新亮点</summary>
+<summary>查看 v2.0.4 至 v2.6.0 更新亮点</summary>
+
+- **v2.6.0 · 全校 55 栋建筑室内精装竣工版**　在零改动室外景观的前提下，新增 **`+16,638` 格**室内精装方块（跨 `529` 区块、调用 **`163` 种** Yuushya 2.3.0 模型）、**`+206` 张**可睡床铺（全图总计 **`767` 张**）与 **`+145` 个**展示实体（铭牌/导视牌/3D 模型，全图室内标牌 `572` 个），一次性补齐此前全部未细化空间：
+  - **6 栋空壳建筑 + 3 处重点楼层**：月湖小屋茶歇吧台与打盹橘猫、西区咖啡茶双厅、十二公寓浴室（洗漱台/镜子/毛巾/浴帘淋浴间/齐平地面排水篦子）、十四公寓北裙房（惠民超市货架/饮料柜/图文快印/果茶吧）、创创园 1F 联合办公大堂与 2F 研讨室/孵化间、天雅苑宾馆 1F 总台与标准套房、图书馆 1F 24H 书吧与 5F 考研静音自习大厅、研学楼 4F 学术报告厅与 5F 院士工作站、健身房 1F 跑步机/前台与 2F 瑜伽操房、服务区 2F 校园书店商业廊；
+  - **旗舰科研、文体与教学办公楼**：探海楼全 4 层主题改造（1F 4 层挑高海洋中庭巨型生态鱼缸 + 科考船 R/V HITWH 与深海潜器微缩模型 + 水文湿实验室、2F 深海珊瑚标本馆、3F 五联监测大屏海洋观测控制中心、4F 海景教授沙龙）、大活 2F 圆形玻璃中庭学生沙龙 / 3F 舞蹈排练厅 / 4F 黑匣子小剧场、主楼 2F/3F/5F 东西翼荣誉长廊与会议室、宁学楼 3 间专业特色教室（计算机实训室/语音室/制图室）、6 栋教学楼按年代区分窗帘百叶窗与教学 D 楼 3F 教师休息室、范学楼 1F 接待大堂与 2F 学院会议室；
+  - **工科实验室、全校 18 栋宿舍与跨建筑公区 4 大细节**：轮机实验室船用柴油主机管线机组与中控台、拖曳水池 3D 船模维护工作台与观测台、高区 5 栋 1F 宿管值班大厅/信报箱/自习角、13 栋老宿舍 1F 宿管室/扩充学生寝室/62 处公共水房、**18/18 教学与公共建筑公共卫生间全覆盖**、**58 块楼层导视牌**、全校走廊灭火器（`101`）/安全出口牌（`106`）/墙挂与吸顶监控（`104`）/3D 自动售货机（修复 `pos=middle` 全量 3D 渲染）/公告栏海报与宿舍阳台 **108 根连杆晾衣架 + 104 组晾晒衣物**；全图 5 套自动化校验 100% 通过。
 
 - **v2.5.0 · 专题室内精装与实验室实景**　在严格保持 `v2.4.0` 全部真实室外建筑与园路零改动的基础上，新增 `9,958` 格室内外精细升级：主楼 1F 行政大堂与 4F 大礼堂红绒舞台/钢琴/校训金字、功学楼《工大讲坛》、车辆实验室 3 辆 3D 汽车与举升架工位、轮机实验室铜质五叶螺旋桨展品、特种陶瓷实验室双发光烧结炉、拖曳水池实验室内地坪铺装、大活音乐排练室与绘画工作室、校史馆微缩沙盘、图书馆 2F 读者服务/自助借还/座位预约、蜗窝咖啡吧台、服务区便利店收银台、球类馆与健身房细节及创新创业路演厅；全校 66 组黑板配齐课程板书/挂钟/音箱、42 栋建筑桌面布置生活学习摆件、食堂 1,649 把餐椅分区换色、室内补光 525 处；室外严格仅在原有实景点位原位替换 155 台 3D 空调外机与 171 根混凝土路灯杆，全图 5 套自动校验全绿通过。
 
@@ -165,7 +170,25 @@
 
 ## 旗舰室内精装与校园生活
 
-### 专题场馆、工科实验室与校园细节升级（v2.5.0 新增）
+### 全校 55 栋建筑室内精装竣工实景（v2.6.0 新增）
+
+| 探海楼 1F（4 层海洋中庭巨型鱼缸 + 科考船与深海潜器微缩模型） | 探海楼 3F（五联发光监测大屏 · 海洋观测控制中心） |
+| :---: | :---: |
+| ![探海楼1F海洋中庭巨型鱼缸](previews/v26_tanhai_aquarium.jpg) | ![探海楼3F海洋观测控制中心](previews/v26_tanhai_datacenter.jpg) |
+
+| 月湖小屋 1F（湖畔茶歇吧台、暖色吊灯与打盹橘猫） | 创创园主楼 1F（联合办公接待大堂与创新创业主背墙） |
+| :---: | :---: |
+| ![月湖小屋茶歇吧台](previews/v26_moon_lake_tea.jpg) | ![创创园1F联合办公大堂](previews/v26_innovation_hub.jpg) |
+
+| 天雅苑宾馆 1F（总台接待大堂、大理石拼花与休息区） | 十二公寓浴室 1F（整排洗手台镜子、淋浴浴帘与齐平排水篦子） |
+| :---: | :---: |
+| ![天雅苑宾馆1F大堂](previews/v26_hotel_lobby.jpg) | ![十二公寓浴室1F](previews/v26_apt12_bathhouse.jpg) |
+
+| 大活 2F（圆形玻璃中庭学生休闲沙龙 · 樱花书岛） | 大活 4F（黑匣子小剧场 · 红绒幕布、钢琴与观众席） |
+| :---: | :---: |
+| ![大活2F圆形玻璃中庭](previews/v26_dahu_rotunda.jpg) | ![大活4F黑匣子小剧场](previews/v26_dahu_theater.jpg) |
+
+### 专题场馆、工科实验室与校园细节升级（v2.5.0）
 
 | 主楼 4F 大礼堂（红绒幕布 + 三角钢琴 + 校训金字舞台） | 车辆实验室（3 辆红/白/蓝 3D 汽车 + 蓝柱举升架工位） |
 | :---: | :---: |
