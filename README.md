@@ -4,7 +4,7 @@
 
 **山海之间 · Yuushya 方块小镇实景复刻版**
 
-<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.8.0" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.8.0-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.8.1" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.8.1-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
 
 [快速下载](#download) · [校园生活游览指南](previews/campus-life/README.md) · [全校航拍](#aerial) · [校园风光](#exterior) · [室内精装](#interior) · [安装指南](#install) · [地标传送](#teleport) · [鸣谢](#acknowledgements)
 
@@ -28,21 +28,23 @@
 
 | 地图规模 | 比例与真实地形 | 建筑与可玩交互 | 自动质检与版本 |
 | :---: | :---: | :---: | :---: |
-| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋全校室内精装 · `8` 座官方校门**<br/>`12` 组暗藏互动电梯 · `767` 张可睡床铺 | **`v2.8.0`（30.0 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
+| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋全校室内精装 · `8` 座官方校门**<br/>`12` 组暗藏互动电梯 · `767` 张可睡床铺 | **`v2.8.1`（30.0 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
 
 <a id="download"></a>
 
 > [!TIP]
-> **[下载 v2.8.0 · 真实校园围墙体系、八座官方校门精修与通海步道保护版](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.8.0)**　[室内游览指南与 17 张实拍](previews/campus-life/README.md)
+> **[下载 v2.8.1 · 室外勘误热修复与全图质检同步版](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.8.1)**　[室内游览指南与 17 张实拍](previews/campus-life/README.md)
 >
-> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.8.0/HITWH_Campus_15x_v2.8.0_MC1.21.1_Yuushya.zip)**（30.0 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
-> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.8.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.8.0.mrpack)**（15 KiB）新玩家可用它安装模组和光影，地图需另行下载。
-> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.8.0/HITWH_Xaero_Waypoints_15x_v2.8.0.zip)**（可选）解压至实例根目录，与本版世界目录配套。
+> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.8.1/HITWH_Campus_15x_v2.8.1_MC1.21.1_Yuushya.zip)**（30.0 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
+> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.8.1/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.8.1.mrpack)**（15 KiB）新玩家可用它安装模组和光影，地图需另行下载。
+> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.8.1/HITWH_Xaero_Waypoints_15x_v2.8.1.zip)**（可选）解压至实例根目录，与本版世界目录配套。
 >
 > **升级前请备份旧世界。** 本版继续使用 `HITWHCampusLife` 目录。请将旧目录移出 `saves/` 后再解压，避免新旧区块混用。
 
 <details>
-<summary>查看 v2.0.4 至 v2.8.0 更新亮点</summary>
+<summary>查看 v2.0.4 至 v2.8.1 更新亮点</summary>
+
+- **v2.8.1 · 室外勘误热修复与全图质检同步版**　在 `v2.8.0` 上执行最小化精准室外勘误（仅变动 `10` 格方块与 `2` 处展示实体，零干扰室内结构）：精确撤回 `v2.7.0` 错位的 **7 处消防栓**（田径场跑道白线、南门立柱顶、主楼两侧车顶×2、主楼北挡土墙下半砖×2、研学楼平台）与主楼北压在排水篦子上的交通标志杆 `T03`（3 格），保留下方所有原有设施；彻底撤除悬空 13 格的学苑餐厅金字 `S09`（全图 UUID 归零）；将宁学楼铭牌 `S07` 跨区块清旧并居中贴墙移至 10 格宽实墙挑台中央；同步加固 `outdoor_real_details.py` 11 项防复发护栏并将 [checks.json](previews/campus-life/checks.json) 同步更新至 `v2.8.1` 实测数据（全部 **6/6 套 QA 通过**）。
 
 - **v2.8.0 · 真实校园围墙体系、八座官方校门精修与通海步道保护版**　严格对照哈工大（威海）官方校园地图、实景门墙照片与路侧人行道数据，在纯净 `v2.7.0` 上新增/精修 **`+19,838` 格**方块（跨 `379` 区块、新增 `11` 块户外 3D 门牌，全部 **6/6 套 QA 校验 100% 通过**）：
   - **10 段零穿模真实校园围墙（`5,381` 唯一列 / `608` 座石柱 / `0` 重复 / `0` 占人行道）**：
@@ -341,7 +343,7 @@
 ### 1. 环境安装（推荐一键整合包，零手动配 Mod）
 
 #### 方式 A：拖入 `.mrpack` 整合包一键安装（推荐）
-1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.8.0.mrpack`（仅约 15 KB，**不含地图存档**）。
+1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.8.1.mrpack`（仅约 15 KB，**不含地图存档**）。
 2. 将该 `.mrpack` 文件**直接拖入 PCL2 / HMCL / XMCL / Prism Launcher / Modrinth App 窗口**并确认安装（需保证电脑已安装 `Java 21`，建议分配 `4G ~ 6G` 内存）。
 3. 启动器会自动联网安装 **Minecraft `1.21.1` + Fabric Loader `0.20.1`**、下方清单中的全部 12 个 Mod、**`Complementary Unbound r5.10.1` 光影**，并自动应用预设配置（简体中文、4 个必开内置连接材质资源包、默认开启光影、Distant Horizons `PRE_EXISTING_ONLY` 远视距防越界配置）。
 
@@ -352,10 +354,10 @@
 - 按下方 [Mod 清单与内置资源包](#mods) 自行安装对应模组与资源包。
 
 ### 2. 安装存档与 36 个校园地标
-1. 前往最新 [Releases (v2.8.0)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.8.0) 下载地图存档 `HITWH_Campus_15x_v2.8.0_MC1.21.1_Yuushya.zip`。
-2. 将解压得到的 `HITWHCampusLife` 文件夹放入实例的 `saves/` 目录，确认 `saves/HITWHCampusLife/level.dat` 存在。进入单人游戏，选择名称末尾带有「校园围墙与八门精修 v2.8.0」的世界。
+1. 前往最新 [Releases (v2.8.1)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.8.1) 下载地图存档 `HITWH_Campus_15x_v2.8.1_MC1.21.1_Yuushya.zip`。
+2. 将解压得到的 `HITWHCampusLife` 文件夹放入实例的 `saves/` 目录，确认 `saves/HITWHCampusLife/level.dat` 存在。进入单人游戏，选择名称末尾带有「校园围墙与室外勘误 v2.8.1」的世界。
 3. 进入存档默认出生在 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
-4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_v2.8.0.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
+4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_v2.8.1.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
 
 ### 3. 互动电梯与宿舍玩法（纯原版命令方块，无需额外 Mod）
 - 全校 **11 栋高层与公共建筑（12 组电梯厅）** 配备玻璃滑动门互动电梯（所有命令方块完全隐藏在墙体内）：

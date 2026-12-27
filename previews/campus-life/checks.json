@@ -1,7 +1,10 @@
 {
-  "version": "v2.4.0",
+  "version": "v2.8.1",
+  "archive_name": "HITWH_Campus_15x_v2.8.1_MC1.21.1_Yuushya.zip",
+  "sha256": "d78019f888bda35fe66d12d430f6d5f976632e76c833921b09cb6e1c22d66f17",
+  "tested_at": "2026-12-28 01:13:23 +08:00",
   "world_folder": "HITWHCampusLife",
-  "level_name": "哈尔滨工业大学(威海) 1.5:1 精装校园 · 方块小镇 · 校园生活 v2.4.0",
+  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 校园围墙与室外勘误 v2.8.1",
   "yuushya_batch2_upgrade": {
     "dahu_framed_windows": true,
     "tanhai_framed_windows": true,
@@ -50,7 +53,7 @@
     "yuanyao_radome": true,
     "gongda_shike_clean": true
   },
-  "campus_life": {
+  "campus_life_interiors": {
     "rooms_connected_to_lifts": 104,
     "bridge": {
       "walk_y": 93,
@@ -76,14 +79,14 @@
       "non_bmp": 0,
       "bad_json": 0,
       "block_entities": {
-        "minecraft:bed": 1122,
+        "minecraft:bed": 1534,
         "minecraft:command_block": 500,
         "minecraft:sign": 263
       }
     },
     "beds": {
-      "total_beds": 561,
-      "halves": 1122,
+      "total_beds": 767,
+      "halves": 1534,
       "missing_be": 0,
       "extra_be": 0,
       "orphan_halves": 0,
@@ -122,7 +125,7 @@
       "foliage_detail": {}
     },
     "furniture_and_stairs": {
-      "furniture_blocks": 57179,
+      "furniture_blocks": 61272,
       "floating_furniture": 0,
       "chair_on_desk": 0,
       "low_headroom_stairs": 0
@@ -164,7 +167,7 @@
           ]
         }
       ],
-      "interior_signs": 230
+      "interior_signs": 611
     },
     "waypoints": {
       "total": 36,
@@ -192,14 +195,364 @@
       "stale_dirs": []
     }
   },
-  "sha256": {
-    "HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip": "ff14b64c2286326ad1197ae31c56faea1d7ce2599b1d0c895297d7afefc8c001",
-    "HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack": "6d1c232f19524d73e1c2e236ba6c69a7eb3304a6fb344b34b877d87306b9170a",
-    "HITWH_Xaero_Waypoints_15x_v2.4.0.zip": "4f5c6b6e7807e87c828b16225faae30491fb80cec53f951f2db7b7c9c3b32f22"
+  "v28_perimeter_audit": {
+    "candidate": "/tmp/v281_candidate/HITWH_v281_candidate.zip",
+    "passed": true,
+    "G1_G4_sidewalk_tests": {
+      "G1_west_beach": {
+        "pass": true,
+        "steps": 15
+      },
+      "G2_sw_gate": {
+        "pass": true,
+        "steps": 6
+      },
+      "G3_willow_sm": {
+        "pass": true,
+        "steps": 4
+      },
+      "G4_small_east": {
+        "pass": true,
+        "steps": 3
+      }
+    },
+    "pavement_19_altered": [],
+    "beach_route_438": {
+      "total": 438,
+      "blocked": 0,
+      "pass": true,
+      "sample": []
+    },
+    "signs_attachment": {
+      "count": 12,
+      "all_attached": true,
+      "old_floating_uuids_remaining": [],
+      "duplicate_uuids_worldwide": 0,
+      "details": [
+        {
+          "uuid": "994f433a-7ac9-5f60-89a9-5abfce858ca2",
+          "pos": [
+            -931.0,
+            78.85,
+            -511.95
+          ],
+          "yaw": 0.0,
+          "dist_center": 0.05,
+          "dist_left_1m": 0.05,
+          "dist_right_1m": 0.05,
+          "attached_ok": true,
+          "text": "{\"text\": \"哈 尔 滨 工 业 大 学 （威 海） 创 新 创 业 园\", \"color\": \"#FFF3D6\""
+        },
+        {
+          "uuid": "10491ce6-f76a-5f6a-9169-c85e4f5bb2f5",
+          "pos": [
+            -718.1,
+            74.55,
+            -15.0
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"小西(南)门\", \"color\": \"#FFD78B\", \"bold\": true}"
+        },
+        {
+          "uuid": "3bb313d2-9ca9-5b26-baa8-11034ebc96c5",
+          "pos": [
+            -775.08,
+            86.92,
+            -831.0
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.08,
+          "dist_left_1m": 0.08,
+          "dist_right_1m": 0.08,
+          "attached_ok": true,
+          "text": "{\"text\": \"哈 尔 滨 工 业 大 学\", \"color\": \"#D92626\", \"bold\": true}"
+        },
+        {
+          "uuid": "b6ed89b1-1054-5714-81d4-c054d3f0da60",
+          "pos": [
+            -775.08,
+            86.24,
+            -831.0
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.08,
+          "dist_left_1m": 0.08,
+          "dist_right_1m": 0.08,
+          "attached_ok": true,
+          "text": "{\"text\": \"HIT WEIHAI · NORTH GATE\", \"color\": \"#FFF3D6\", \"bol"
+        },
+        {
+          "uuid": "b5ee452f-2614-5731-93bf-1587682c1a0d",
+          "pos": [
+            -931.5,
+            75.45,
+            -717.9
+          ],
+          "yaw": 0.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"双创小西门\\n通 往 金 海 滩 →\", \"color\": \"#FFD78B\", \"bold\": t"
+        },
+        {
+          "uuid": "a57490bc-5a3f-57d1-b709-255385d5315d",
+          "pos": [
+            -959.1,
+            75.45,
+            -695.5
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"双创小西门\\n直 通 金 海 滩\", \"color\": \"#FFD78B\", \"bold\": tru"
+        },
+        {
+          "uuid": "51c32878-80b0-5b73-8c16-f2ed1e7d0fbb",
+          "pos": [
+            -685.1,
+            102.55,
+            -1173.0
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"探海楼小门\", \"color\": \"#FFD78B\", \"bold\": true}"
+        },
+        {
+          "uuid": "bc44dc73-d1d3-5f91-b9f5-185bb1b7b2d1",
+          "pos": [
+            -829.1,
+            73.45,
+            224.5
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"哈 尔 滨 工 业 大 学\\n西   南   门\", \"color\": \"#D92626\", \"bo"
+        },
+        {
+          "uuid": "5c28d3e3-3efb-5eb1-8188-d7399cf4f73c",
+          "pos": [
+            -829.1,
+            72.4,
+            224.5
+          ],
+          "yaw": 90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"SOUTHWEST GATE\", \"color\": \"#FFD78B\", \"bold\": true}"
+        },
+        {
+          "uuid": "1e5cdc18-ac87-51de-a82f-8be255a50bc0",
+          "pos": [
+            378.1,
+            80.15,
+            80.5
+          ],
+          "yaw": -90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"哈 尔 滨 工 业 大 学\", \"color\": \"#D92626\", \"bold\": true}"
+        },
+        {
+          "uuid": "2cb24b45-5857-513a-92b9-25d8f58e0421",
+          "pos": [
+            378.1,
+            79.35,
+            80.5
+          ],
+          "yaw": -90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"HARBIN INSTITUTE OF TECHNOLOGY · EAST GATE\", \"colo"
+        },
+        {
+          "uuid": "352c558e-b262-55f7-a9f4-87a359037783",
+          "pos": [
+            517.1,
+            76.55,
+            577.0
+          ],
+          "yaw": -90.0,
+          "dist_center": 0.1,
+          "dist_left_1m": 0.1,
+          "dist_right_1m": 0.1,
+          "attached_ok": true,
+          "text": "{\"text\": \"小  东  门\", \"color\": \"#FFD78B\", \"bold\": true}"
+        }
+      ]
+    }
   },
-  "sizes_bytes": {
-    "HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip": 33740651,
-    "HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack": 14382,
-    "HITWH_Xaero_Waypoints_15x_v2.4.0.zip": 2410
+  "v281_outdoor_repair": {
+    "entity_patch": {
+      "s09_removed": 1,
+      "s07_moved_from_old_chunk": 1,
+      "s07_new_pos": [
+        -620.5,
+        91.5,
+        -851.92
+      ]
+    },
+    "anti_recurrence": {
+      "hydrants_rejected": {
+        "H01": true,
+        "H07": true,
+        "H08": true,
+        "H09": true,
+        "H10": true,
+        "H15": true,
+        "H16": true
+      },
+      "t03_rejected": true,
+      "s09_rejected": true,
+      "s07_old_rejected": true,
+      "s07_new_accepted": true,
+      "all_passed": true
+    },
+    "exact_diff": {
+      "blocks_reverted": 10,
+      "block_details": [
+        {
+          "id": "H01",
+          "xyz": [
+            -16,
+            76,
+            490
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "smooth_stonetile"
+        },
+        {
+          "id": "H07",
+          "xyz": [
+            -35,
+            83,
+            32
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "black_concrete_top"
+        },
+        {
+          "id": "H08",
+          "xyz": [
+            35,
+            83,
+            32
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "smooth_dark_stonetile"
+        },
+        {
+          "id": "H09",
+          "xyz": [
+            -45,
+            99,
+            -114
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "smooth_stone_slab"
+        },
+        {
+          "id": "H10",
+          "xyz": [
+            45,
+            99,
+            -114
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "smooth_stone_slab"
+        },
+        {
+          "id": "H15",
+          "xyz": [
+            182,
+            86,
+            468
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "smooth_quartz"
+        },
+        {
+          "id": "H16",
+          "xyz": [
+            -330,
+            72,
+            180
+          ],
+          "before": "fire_hydrant",
+          "after": "air",
+          "support_preserved": "white_concrete_top"
+        },
+        {
+          "id": "T03_post",
+          "xyz": [
+            15,
+            81,
+            -112
+          ],
+          "before": "post_gray_concrete",
+          "after": "air"
+        },
+        {
+          "id": "T03_pole",
+          "xyz": [
+            15,
+            82,
+            -112
+          ],
+          "before": "pole_gray_concrete",
+          "after": "air"
+        },
+        {
+          "id": "T03_sign",
+          "xyz": [
+            15,
+            83,
+            -112
+          ],
+          "before": "traffic_sign_18",
+          "after": "air"
+        }
+      ],
+      "s09_remaining": 0,
+      "s07_occurrences": 1,
+      "s07_pos": [
+        -620.5,
+        91.5,
+        -851.92
+      ],
+      "s07_5pt_backing": [
+        "smooth_stonetile",
+        "smooth_stonetile",
+        "smooth_stonetile",
+        "smooth_stonetile",
+        "smooth_stonetile"
+      ],
+      "duplicate_uuids_worldwide": 0,
+      "passed": true
+    }
   }
 }
