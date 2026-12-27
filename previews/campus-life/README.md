@@ -1,8 +1,8 @@
-# 校园生活 · v2.2.0 游览指南
+# 校园生活 · v2.4.0 游览指南
 
-[下载地图与配套文件](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.2.0) · [返回项目首页](../../README.md)
+[下载地图与配套文件](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.4.0) · [返回项目首页](../../README.md)
 
-本版保留了 v2.1.1 的校园地形和建筑外观。打开 Minecraft Java 1.21.1 的单人游戏，选择名称末尾带「校园生活 v2.2.0」的世界。截图使用方块小镇 2.3.0 和 Complementary Unbound 光影，未叠加可选资源包。
+本指南沿用 v2.2.0 的室内实拍，下载链接和游览路线适用于 v2.4.0。打开 Minecraft Java 1.21.1 的单人游戏，选择名称末尾带「校园生活 v2.4.0」的世界。截图使用方块小镇 2.3.0 和 Complementary Unbound 光影，未叠加可选资源包。
 
 ## 五分钟路线
 
@@ -28,11 +28,11 @@
 | 主楼三层北连桥入口 | `/tp @s 0 93 -23.5 180 -4` |
 | 主楼三层连廊 | `/tp @s -0.5 93 -87.5 180 3` |
 
-## 这版做了什么
+## 寝室、餐厅和连廊
 
 - 13、14 公寓共 104 间四人寝，包括 90 间高床房和 14 间矮床房。连同一至十二公寓的 57 处样板间和留学生公寓的 10 间，共布置 171 间。地图共有 561 张床。楼内仍有未建模的门后空间。
 - 学子餐厅四层、学苑餐厅两层、天雅轩两层共有 2,393 个餐位。学子和学苑合计 56 个售餐档口。室内布置、档口名称和菜单按游戏体验设计。餐食、洗衣机与收银机为场景装饰，没有新增点餐或洗衣机制。
-- 主楼三楼两道隔墙已开门洞，通往原有北门和桥面。山地和桥梁沿用 v2.1.1。可在 [检查记录](checks.json) 查看逐项结果。
+- 主楼三楼两道隔墙已开门洞，通往原有北门和桥面。可在 [检查记录](checks.json) 查看逐项结果。
 
 ## 实机画面
 
@@ -140,7 +140,7 @@
 
 ## 安装地图和地标
 
-1. 已有兼容游戏实例可直接使用。新实例可导入 [`.mrpack` 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.2.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.2.0.mrpack) 安装游戏环境，整合包不含世界。
-2. 将[地图压缩包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.2.0/HITWH_Campus_15x_v2.2.0_MC1.21.1_Yuushya.zip)解压至实例的 `saves` 目录，确认路径为 `saves/HITWHCampusLife/level.dat`。已经有同名世界时先备份，避免覆盖个人进度。
-3. 需要小地图地标时，将[配套的 Xaero 压缩包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.2.0/HITWH_Xaero_Waypoints_15x_v2.2.0.zip)解压至实例根目录，保留 `HITWHCampusLife` 目录名。包内两种路径对应同一套 36 个地标。
+1. 已有兼容游戏实例可直接使用。新实例可导入 [`.mrpack` 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.4.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack) 安装游戏环境，整合包不含世界。
+2. 将[地图压缩包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.4.0/HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip)解压至实例的 `saves` 目录，确认路径为 `saves/HITWHCampusLife/level.dat`。已经有同名世界时先备份，避免覆盖个人进度。
+3. 需要小地图地标时，将[配套的 Xaero 压缩包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.4.0/HITWH_Xaero_Waypoints_15x_v2.4.0.zip)解压至实例根目录，保留 `HITWHCampusLife` 目录名。包内两种路径对应同一套 36 个地标。
 4. [Yuushya 16x 0.20.0](https://modrinth.com/resourcepack/yuushya-16x/version/TuwbZAy3) 可选。它会加深木材色调和顶板接缝。实拍使用整合包自带材质。

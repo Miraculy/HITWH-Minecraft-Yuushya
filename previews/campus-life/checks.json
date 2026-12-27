@@ -1,66 +1,72 @@
 {
-  "version": "v2.2.0",
-  "base_sha256": "10bacea164c756dd0707733378a3aec9c1fe5db33cdea41c671b3553dd8f0af8",
-  "edits": {
-    "residences": {
-      "loft_rooms": 90,
-      "personal_stations": 416,
-      "room_doors": 104,
-      "low_rooms": 14,
-      "13b_passages": 11,
-      "attic_flights": 5,
-      "laundry_bays": 65
-    },
-    "old_dorms": {
-      "lights_moved_under_floor": 4,
-      "raised_thresholds": 1,
-      "older_furnished_bays": 57,
-      "older_new_beds": 101,
-      "older_bays_skipped": 0,
-      "older_landing_blocks": 5,
-      "stair_turns_cleared": 1,
-      "international_furnished_bays": 10,
-      "common_study_kits": 199
-    },
-    "dining": {
-      "dining_meals_off_floor": 14,
-      "xuezi_chairs_repaired": 40,
-      "xuezi_joined_tops": 939,
-      "xuezi_window_booths": 3,
-      "xuezi_four_seat_sets": 33,
-      "xueyuan_hotpot_stools": 22,
-      "xueyuan_chairs_repaired": 179,
-      "xueyuan_four_seat_sets_1f": 21,
-      "xueyuan_four_seat_sets_2f": 46,
-      "tianya_round_tables": 12,
-      "tianya_seats": 108,
-      "tianya_pendant_groups": 12,
-      "tianya_tea_consoles": 3,
-      "dining_places_checked": 2393
-    },
-    "food_hall": {
-      "food_signs": 60,
-      "xuezi_windows": 19,
-      "xueyuan_windows": 37,
-      "tray_returns": 2
-    },
-    "seat_access": {
-      "xuezi_obstructed_chairs": 92,
-      "xuezi_lounge_tables": 20,
-      "xuezi_lounge_chairs": 94,
-      "xuezi_accessible_chairs": 1977,
-      "dining_places_checked": 2393
-    },
-    "bridge_access": {
-      "bridge_access_blocks": 304
-    },
-    "beds": 561,
-    "chunks_edited": 153,
-    "blocks_changed": 43669,
-    "displays": 230,
-    "unchanged_chunks": 30627
+  "version": "v2.4.0",
+  "world_folder": "HITWHCampusLife",
+  "level_name": "哈尔滨工业大学(威海) 1.5:1 精装校园 · 方块小镇 · 校园生活 v2.4.0",
+  "yuushya_batch2_upgrade": {
+    "dahu_framed_windows": true,
+    "tanhai_framed_windows": true,
+    "museum_framed_windows": true,
+    "main_non_south_windows": true,
+    "library_west_entry_windows": true,
+    "retaining_walls_yuushya_masonry": true,
+    "museum_gray_tile_roof": true,
+    "moon_lake_scarlet_roof": true,
+    "dahu_scarlet_roof": true,
+    "crosswalks_main_and_south": true,
+    "entrance_pots_grounded": true,
+    "_counts": {
+      "dahu_wins": 2160,
+      "tanhai_wins": 1114,
+      "museum_wins": 410,
+      "main_wins": 6804,
+      "lib_wins": 107,
+      "rw_main_north": 1485,
+      "moon_scarlet": 591,
+      "dahu_scarlet": 1911
+    }
   },
-  "tests": {
+  "yuushya_visual_upgrade": {
+    "bridge_marble_columns": true,
+    "gazebo_marble_columns": true,
+    "modern_outdoor_stairs": true,
+    "library_handrails": true,
+    "medieval_park_lamps": true,
+    "sleek_blue_lamps": true,
+    "basketball_hoops_30": true,
+    "library_bikes_and_bins": true,
+    "road_drains": true,
+    "court_wire_fences": true,
+    "tennis_nets_13": true
+  },
+  "mountain_and_bridge": {
+    "main_rear_bridge": true,
+    "main_north_retaining_wall": true,
+    "history_museum_entrance": true,
+    "xueyuan_canteen_stairs": true,
+    "dingxiang_gazebo": true,
+    "apt12_grand_stairs": true,
+    "library_hollow_underpass": true,
+    "dahu_north_retaining_wall": true,
+    "yuanyao_radome": true,
+    "gongda_shike_clean": true
+  },
+  "campus_life": {
+    "rooms_connected_to_lifts": 104,
+    "bridge": {
+      "walk_y": 93,
+      "doors": 2,
+      "steps_to_bridge_z_minus_106": [
+        187,
+        186
+      ],
+      "clear_width": 4,
+      "guardrail_length_each_side": 67
+    },
+    "dining_places_checked": 2393,
+    "xuezi_reachable_chairs": 1977,
+    "older_doorways_checked": 57
+  },
+  "validate_world": {
     "chunks": {
       "region_files": 49,
       "empty_mca": 0,
@@ -116,7 +122,7 @@
       "foliage_detail": {}
     },
     "furniture_and_stairs": {
-      "furniture_blocks": 57149,
+      "furniture_blocks": 57179,
       "floating_furniture": 0,
       "chair_on_desk": 0,
       "low_headroom_stairs": 0
@@ -184,34 +190,16 @@
       "spawn_safe": true,
       "has_icon": true,
       "stale_dirs": []
-    },
-    "outdoor_structures": {
-      "main_rear_bridge": true,
-      "main_north_retaining_wall": true,
-      "history_museum_entrance": true,
-      "xueyuan_canteen_stairs": true,
-      "dingxiang_gazebo": true,
-      "apt12_grand_stairs": true,
-      "library_hollow_underpass": true,
-      "dahu_north_retaining_wall": true,
-      "yuanyao_radome": true,
-      "gongda_shike_clean": true
-    },
-    "campus_life": {
-      "rooms_connected_to_lifts": 104,
-      "bridge": {
-        "walk_y": 93,
-        "doors": 2,
-        "steps_to_bridge_z_minus_106": [
-          187,
-          186
-        ],
-        "clear_width": 4,
-        "guardrail_length_each_side": 67
-      },
-      "dining_places_checked": 2393,
-      "xuezi_reachable_chairs": 1977,
-      "older_doorways_checked": 57
     }
+  },
+  "sha256": {
+    "HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip": "ff14b64c2286326ad1197ae31c56faea1d7ce2599b1d0c895297d7afefc8c001",
+    "HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack": "6d1c232f19524d73e1c2e236ba6c69a7eb3304a6fb344b34b877d87306b9170a",
+    "HITWH_Xaero_Waypoints_15x_v2.4.0.zip": "4f5c6b6e7807e87c828b16225faae30491fb80cec53f951f2db7b7c9c3b32f22"
+  },
+  "sizes_bytes": {
+    "HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip": 33740651,
+    "HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack": 14382,
+    "HITWH_Xaero_Waypoints_15x_v2.4.0.zip": 2410
   }
 }

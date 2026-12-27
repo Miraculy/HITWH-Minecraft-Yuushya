@@ -4,7 +4,7 @@
 
 **山海之间 · Yuushya 方块小镇实景复刻版**
 
-<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.3.0" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.3.0-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.4.0" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.4.0-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
 
 [快速下载](#download) · [校园生活游览指南](previews/campus-life/README.md) · [全校航拍](#aerial) · [校园风光](#exterior) · [室内精装](#interior) · [安装指南](#install) · [地标传送](#teleport) · [鸣谢](#acknowledgements)
 
@@ -28,22 +28,23 @@
 
 | 地图规模 | 比例与真实地形 | 建筑与可玩交互 | 自动质检与版本 |
 | :---: | :---: | :---: | :---: |
-| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋室内精装建筑**<br/>`12` 组暗藏互动电梯 · `561` 张床铺 | **`v2.3.0`（34.9 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
+| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋室内精装建筑**<br/>`12` 组暗藏互动电梯 · `561` 张床铺 | **`v2.4.0`（32.2 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
 
 <a id="download"></a>
 
 > [!TIP]
-> **[下载 v2.3.0 · Yuushya 精装质感与透明球场](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.3.0)**　[17 张室内游览指南](previews/campus-life/README.md)
+> **[下载 v2.4.0 · 校园幕墙、瓦顶与街景](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.4.0)**　[室内游览指南与 17 张实拍](previews/campus-life/README.md)
 >
-> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.3.0/HITWH_Campus_15x_v2.3.0_MC1.21.1_Yuushya.zip)**（34.9 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
-> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.3.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.3.0.mrpack)**（14 KiB）新玩家可用它安装模组和光影，地图需另行下载。
-> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.3.0/HITWH_Xaero_Waypoints_15x_v2.3.0.zip)**（可选）解压至实例根目录，与本版世界目录配套。
+> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.4.0/HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip)**（32.2 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
+> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.4.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack)**（14 KiB）新玩家可用它安装模组和光影，地图需另行下载。
+> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.4.0/HITWH_Xaero_Waypoints_15x_v2.4.0.zip)**（可选）解压至实例根目录，与本版世界目录配套。
 >
-> 完整保留 `v2.2.0` 的全部寝室、餐厅与主楼 3F 北连桥连廊；已有同名 `HITWHCampusLife` 存档时，请先备份个人进度。
+> **升级前请备份旧世界。** 本版继续使用 `HITWHCampusLife` 目录。请将旧目录移出 `saves/` 后再解压，避免新旧区块混用。
 
 <details>
-<summary>查看 v2.0.4 至 v2.3.0 更新亮点</summary>
+<summary>查看 v2.0.4 至 v2.4.0 更新亮点</summary>
 
+- **v2.4.0 · 校园幕墙、瓦顶与街景**　主楼、大学生活动中心、探海楼、校史馆和图书馆西入口换上分色窗框。校史馆、月湖小屋和大学生活动中心更新瓦顶，四处挡土墙改用分层石砌饰面。南校门与主楼桥下增加斑马线，沿路可见花簇、落叶和入口盆栽。
 - **v2.3.0 · Yuushya 精装质感与透明球场**　利用 Yuushya 方块小镇 2.3.0 专属建筑与生活细节方块完成全校第一批室外视觉升级：主楼北连桥 `2×4` 巨柱与 5F–6F 壁柱升级为带柱础/凹槽/柱头的雕花大理石柱（`chiseled_vertical_marble`），丁香园望海亭 8 柱升级为细圆大理石柱（`column_smooth_marble`），5 处室外大台阶（562 格）换装现代花岗岩石阶（`stairs_smooth_stonetile/dark_stonetile/marble`）并为图书馆大台阶配备 4 道斜向金属扶手；全校室外复古铁灯（4 盏）、工大时刻草坪矮灯（64 盏）与蓝杆现代灯（9 盏）全面升级为 Yuushya 真实灯具模型；**15 片篮球场**全面换装 **30 副真 3D 透明篮板篮球架**（`basketball_hoop_head`），**15 片篮球场 + 13 片网球场**原有 `1,092` 列（`7,351` 格）实心锈蚀铁皮围墙全面替换为通透金属铁丝网 + 239 根墨绿钢管立柱与顶部横梁，**13 片网球场**实心白混凝土球网墙同步升级为齐腰高透明编织球网与 26 根深黑网柱；并在图书馆架空通廊、学苑广场、主楼北环路等 1:1 增添蓝色校园单车/停车架、双联分类垃圾桶、路锥、户外长椅与齐平嵌入路面的雨水篦子；同步修复 `mountain_and_bridge.py` 达到严格 0 差异幂等性，全图 4 套校验全绿通过。
 
 - **v2.2.0 · 校园生活**　重新布置 171 间寝室和三处餐厅的 8 个楼层，增加洗衣区、靠窗卡座、分色档口和宴席桌。打通主楼三楼电梯通往北连桥的路线，保留 v2.1.1 的山地和园路。
@@ -98,6 +99,20 @@
 | 图书馆西侧主入口正立面 | 金海滩与小石岛湾落日 |
 | :---: | :---: |
 | ![图书馆西立面](previews/ingame_15x_clean_library.png) | ![金海滩与小石岛湾落日](previews/ingame_angle_coast.png) |
+
+### 校园幕墙、瓦顶与街景（v2.4.0）
+
+沿南校门中轴线向北走，先看新画的斑马线，再从主楼北连桥下穿过。到大学生活动中心后，可以进楼对照窗框内外两侧的视野。
+
+| 南校门 · 中轴路口 | 主楼 · 北连桥下 |
+| :---: | :---: |
+| ![南校门斑马线](previews/ingame_b2_south_gate_cw_sakura.png) | ![主楼桥下的斑马线与石墙](previews/ingame_b2_main_bridge_wall_cw.png) |
+| **大学生活动中心 · 黑框幕墙与红瓦** | **大学生活动中心 · 从室内看向窗外** |
+| ![大学生活动中心外立面](previews/ingame_b2_dahu_curtain_roof.png) | ![大学生活动中心室内窗景](previews/ingame_b2_dahu_indoor_window.png) |
+| **探海楼 · 青色窗框** | **校史馆 · 灰瓦与黑色窗框** |
+| ![探海楼外立面](previews/ingame_b2_tanhai_curtain.png) | ![校史馆门廊和屋顶](previews/ingame_b2_museum_roof_win.png) |
+| **月湖小屋 · 红瓦坡顶** | **学苑餐厅东侧 · 石砌挡土墙** |
+| ![月湖小屋红瓦屋顶](previews/ingame_b2_moon_lake_roof.png) | ![学苑餐厅东侧挡土墙](previews/ingame_b2_xueyuan_retaining.png) |
 
 ### Yuushya 2.3.0 精装质感、透明球场与校园生活细节（v2.3.0 新增）
 
@@ -216,7 +231,7 @@
 ### 1. 环境安装（推荐一键整合包，零手动配 Mod）
 
 #### 方式 A：拖入 `.mrpack` 整合包一键安装（推荐）
-1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.3.0.mrpack`（仅约 14 KB，**不含地图存档**）。
+1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.4.0.mrpack`（仅约 14 KB，**不含地图存档**）。
 2. 将该 `.mrpack` 文件**直接拖入 PCL2 / HMCL / XMCL / Prism Launcher / Modrinth App 窗口**并确认安装（需保证电脑已安装 `Java 21`，建议分配 `4G ~ 6G` 内存）。
 3. 启动器会自动联网安装 **Minecraft `1.21.1` + Fabric Loader `0.20.1`**、下方清单中的全部 12 个 Mod、**`Complementary Unbound r5.10.1` 光影**，并自动应用预设配置（简体中文、4 个必开内置连接材质资源包、默认开启光影、Distant Horizons `PRE_EXISTING_ONLY` 远视距防越界配置）。
 
@@ -227,10 +242,10 @@
 - 按下方 [Mod 清单与内置资源包](#mods) 自行安装对应模组与资源包。
 
 ### 2. 安装存档与 36 个校园地标
-1. 前往最新 [Releases (v2.3.0)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.3.0) 下载地图存档 `HITWH_Campus_15x_v2.3.0_MC1.21.1_Yuushya.zip`。
-2. 将解压得到的 `HITWHCampusLife` 文件夹放入实例的 `saves/` 目录，确认 `saves/HITWHCampusLife/level.dat` 存在。进入单人游戏，选择名称末尾带有「校园生活 v2.3.0」的世界。
+1. 前往最新 [Releases (v2.4.0)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.4.0) 下载地图存档 `HITWH_Campus_15x_v2.4.0_MC1.21.1_Yuushya.zip`。
+2. 将解压得到的 `HITWHCampusLife` 文件夹放入实例的 `saves/` 目录，确认 `saves/HITWHCampusLife/level.dat` 存在。进入单人游戏，选择名称末尾带有「校园生活 v2.4.0」的世界。
 3. 进入存档默认出生在 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
-4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_v2.3.0.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
+4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_v2.4.0.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
 
 ### 3. 互动电梯与宿舍玩法（纯原版命令方块，无需额外 Mod）
 - 全校 **11 栋高层与公共建筑（12 组电梯厅）** 配备玻璃滑动门互动电梯（所有命令方块完全隐藏在墙体内）：
