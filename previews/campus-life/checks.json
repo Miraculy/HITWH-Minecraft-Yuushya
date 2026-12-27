@@ -1,0 +1,217 @@
+{
+  "version": "v2.2.0",
+  "base_sha256": "10bacea164c756dd0707733378a3aec9c1fe5db33cdea41c671b3553dd8f0af8",
+  "edits": {
+    "residences": {
+      "loft_rooms": 90,
+      "personal_stations": 416,
+      "room_doors": 104,
+      "low_rooms": 14,
+      "13b_passages": 11,
+      "attic_flights": 5,
+      "laundry_bays": 65
+    },
+    "old_dorms": {
+      "lights_moved_under_floor": 4,
+      "raised_thresholds": 1,
+      "older_furnished_bays": 57,
+      "older_new_beds": 101,
+      "older_bays_skipped": 0,
+      "older_landing_blocks": 5,
+      "stair_turns_cleared": 1,
+      "international_furnished_bays": 10,
+      "common_study_kits": 199
+    },
+    "dining": {
+      "dining_meals_off_floor": 14,
+      "xuezi_chairs_repaired": 40,
+      "xuezi_joined_tops": 939,
+      "xuezi_window_booths": 3,
+      "xuezi_four_seat_sets": 33,
+      "xueyuan_hotpot_stools": 22,
+      "xueyuan_chairs_repaired": 179,
+      "xueyuan_four_seat_sets_1f": 21,
+      "xueyuan_four_seat_sets_2f": 46,
+      "tianya_round_tables": 12,
+      "tianya_seats": 108,
+      "tianya_pendant_groups": 12,
+      "tianya_tea_consoles": 3,
+      "dining_places_checked": 2393
+    },
+    "food_hall": {
+      "food_signs": 60,
+      "xuezi_windows": 19,
+      "xueyuan_windows": 37,
+      "tray_returns": 2
+    },
+    "seat_access": {
+      "xuezi_obstructed_chairs": 92,
+      "xuezi_lounge_tables": 20,
+      "xuezi_lounge_chairs": 94,
+      "xuezi_accessible_chairs": 1977,
+      "dining_places_checked": 2393
+    },
+    "bridge_access": {
+      "bridge_access_blocks": 304
+    },
+    "beds": 561,
+    "chunks_edited": 153,
+    "blocks_changed": 43669,
+    "displays": 230,
+    "unchanged_chunks": 30627
+  },
+  "tests": {
+    "chunks": {
+      "region_files": 49,
+      "empty_mca": 0,
+      "chunks_ok": 30780,
+      "corrupt": 0,
+      "bad_data_version": 0,
+      "non_bmp": 0,
+      "bad_json": 0,
+      "block_entities": {
+        "minecraft:bed": 1122,
+        "minecraft:command_block": 500,
+        "minecraft:sign": 263
+      }
+    },
+    "beds": {
+      "total_beds": 561,
+      "halves": 1122,
+      "missing_be": 0,
+      "extra_be": 0,
+      "orphan_halves": 0,
+      "obstructed_headroom": 0
+    },
+    "doors": {
+      "lower": 3620,
+      "upper": 3620,
+      "orphan_halves": 0,
+      "blocked_or_floating_tall_doors": 0
+    },
+    "attachments": {
+      "buttons": 250,
+      "floating_buttons": 0,
+      "signs": 263,
+      "floating_signs": 0,
+      "floating_carpets": 0,
+      "floating_plates": 0,
+      "floating_flowers": 0
+    },
+    "lighting": {
+      "buildings_checked": 55,
+      "dark_buildings": 0,
+      "main_b1_lights": 93
+    },
+    "elevators": {
+      "cmd_blocks": 500,
+      "exposed_cmd_faces": 0,
+      "unique_tp_targets": 92,
+      "unsafe_tp_targets": 0
+    },
+    "intrusions": {
+      "terrain_buildings": 0,
+      "terrain_detail": {},
+      "foliage_buildings": 0,
+      "foliage_detail": {}
+    },
+    "furniture_and_stairs": {
+      "furniture_blocks": 57149,
+      "floating_furniture": 0,
+      "chair_on_desk": 0,
+      "low_headroom_stairs": 0
+    },
+    "circulation": {
+      "anxue_foyer_ok": true,
+      "lib_5f_light_gaps": 0,
+      "lib_west_steps": 25
+    },
+    "exterior_and_landmarks": {
+      "track_painted": 16012,
+      "basketball_painted": 16669,
+      "tennis_painted": 17214,
+      "main_glass_windows": 326,
+      "star_gold_blocks": 22,
+      "text_displays": [
+        {
+          "text": "规格严格　功夫到家",
+          "pos": [
+            0.0,
+            70.31,
+            336.04
+          ]
+        },
+        {
+          "text": "哈尔滨工业大学（威海）",
+          "pos": [
+            0.0,
+            87.27,
+            575.05
+          ]
+        },
+        {
+          "text": "哈尔滨工业大学",
+          "pos": [
+            8.0,
+            72.91,
+            1136.12
+          ]
+        }
+      ],
+      "interior_signs": 230
+    },
+    "waypoints": {
+      "total": 36,
+      "unsafe": 0,
+      "unsafe_detail": []
+    },
+    "street_lamps": {
+      "total_placed": 279,
+      "boulevard_total": 18,
+      "boulevard_bad": 0,
+      "road_checked": 206,
+      "road_reversed": 0,
+      "road_sideways": 0,
+      "bad_sample": []
+    },
+    "spawn_and_hygiene": {
+      "level_data_version": 3955,
+      "spawn": [
+        0,
+        72,
+        549
+      ],
+      "spawn_safe": true,
+      "has_icon": true,
+      "stale_dirs": []
+    },
+    "outdoor_structures": {
+      "main_rear_bridge": true,
+      "main_north_retaining_wall": true,
+      "history_museum_entrance": true,
+      "xueyuan_canteen_stairs": true,
+      "dingxiang_gazebo": true,
+      "apt12_grand_stairs": true,
+      "library_hollow_underpass": true,
+      "dahu_north_retaining_wall": true,
+      "yuanyao_radome": true,
+      "gongda_shike_clean": true
+    },
+    "campus_life": {
+      "rooms_connected_to_lifts": 104,
+      "bridge": {
+        "walk_y": 93,
+        "doors": 2,
+        "steps_to_bridge_z_minus_106": [
+          187,
+          186
+        ],
+        "clear_width": 4,
+        "guardrail_length_each_side": 67
+      },
+      "dining_places_checked": 2393,
+      "xuezi_reachable_chairs": 1977,
+      "older_doorways_checked": 57
+    }
+  }
+}

@@ -4,9 +4,9 @@
 
 **山海之间 · Yuushya 方块小镇实景复刻版**
 
-<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.1.1" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.1.1-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Minecraft-1.21.1-52A535?style=flat-square&logo=minecraft&logoColor=white" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Loader-Fabric_0.20.1-DBD0B4?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Mod-Yuushya_2.3.0-3B82F6?style=flat-square" style="display:inline-block;margin:2px;" /> <img src="https://img.shields.io/badge/Scale-1.5%3A1_Full_Campus-F59E0B?style=flat-square" style="display:inline-block;margin:2px;" /> <a href="https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.2.0" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/Release-v2.2.0-10B981?style=flat-square" style="display:inline-block;" /></a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" style="display:inline-block;margin:2px;"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-64748B?style=flat-square" style="display:inline-block;" /></a></p>
 
-[快速下载](#download) · [全校航拍](#aerial) · [校园风光](#exterior) · [室内精装](#interior) · [安装指南](#install) · [地标传送](#teleport) · [鸣谢](#acknowledgements)
+[快速下载](#download) · [校园生活游览指南](previews/campus-life/README.md) · [全校航拍](#aerial) · [校园风光](#exterior) · [室内精装](#interior) · [安装指南](#install) · [地标传送](#teleport) · [鸣谢](#acknowledgements)
 
 <br/>
 
@@ -28,22 +28,24 @@
 
 | 地图规模 | 比例与真实地形 | 建筑与可玩交互 | 自动质检与版本 |
 | :---: | :---: | :---: | :---: |
-| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋室内精装建筑**<br/>`12` 组暗藏互动电梯 · `453` 张可入睡床铺 | **`v2.1.1`（34.3 MB）**<br/>30,780 区块 13 维度零缺陷质检通过 |
+| **`2,736 × 2,880` 格**<br/>`30,780` 个预生成区块（`49` 个区域文件） | **`1.5:1` 空间尺度**<br/>海平面 `Y=63` → 十四公寓 `Y=145` → 远遥山雷达峰 `Y=241` | **`55` 栋室内精装建筑**<br/>`12` 组暗藏互动电梯 · `561` 张床铺 | **`v2.2.0`（31.9 MiB）**<br/>[全图检查记录](previews/campus-life/checks.json) |
 
 <a id="download"></a>
 
 > [!TIP]
-> **立即获取最新版**：前往 [**Releases · v2.1.1**](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.1.1) 下载以下配套文件（后续每个 Release 均会同步附带）：
-> - **地图存档**：`HITWH_Campus_15x_v2.1.1_MC1.21.1_Yuushya.zip`（34.3 MB）
-> - **一键整合包（推荐）**：`HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.1.1.mrpack`（14 KB · 拖入 PCL2 / HMCL / XMCL / Prism 即可自动安装游戏环境、全部 Mod 与光影，不含地图）
-> - **36 地标包（可选）**：`HITWH_Xaero_Waypoints_15x_36.zip`（2.4 KB）
+> **[下载 v2.2.0 · 校园生活](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.2.0)**　[17 张实机画面与传送坐标](previews/campus-life/README.md)
 >
-> 升级前请备份原有存档，并同步更新地标包。
+> - **[地图存档](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.2.0/HITWH_Campus_15x_v2.2.0_MC1.21.1_Yuushya.zip)**（31.9 MiB）解压至实例的 `saves/` 目录，保留 `HITWHCampusLife` 文件夹名。
+> - **[Fabric 整合包](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.2.0/HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.2.0.mrpack)**（14 KiB）新玩家可用它安装模组和光影，地图需另行下载。
+> - **[Xaero 的 36 个地标](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/download/v2.2.0/HITWH_Xaero_Waypoints_15x_v2.2.0.zip)**（可选）解压至实例根目录，与本版世界目录配套。
+>
+> 新版可以和 v2.1.1 并存。已有同名存档时，请先备份个人进度。
 
 <details>
-<summary>查看 v2.0.4 ~ v2.1.1 更新亮点</summary>
+<summary>查看 v2.0.4 至 v2.2.0 更新亮点</summary>
 
-- **v2.1.1（最新 · 热修复）**：修复 `v2.1.0` 中工大时刻花钟与望海园之间中央山坡地形异常——彻底还原 `25,477` 列原有弧形石砖园路与平整坡面（消除全部 739 处路面下陷沟槽与重复叠高的发光锯齿护栏），改为严格沿真实弧形园路外缘布置 64 盏幂等不叠高的低矮暖光草坪柱灯，并在 `mountain_and_bridge.py` 中全局加固 `find_ground_y` 防叠高机制与自动化回归断言。
+- **v2.2.0 · 校园生活**　重新布置 171 间寝室和三处餐厅的 8 个楼层，增加洗衣区、靠窗卡座、分色档口和宴席桌。打通主楼三楼电梯通往北连桥的路线，保留 v2.1.1 的山地和园路。
+- **v2.1.1 · 热修复**　修复 `v2.1.0` 中工大时刻花钟与望海园之间中央山坡地形异常——彻底还原 `25,477` 列原有弧形石砖园路与平整坡面（消除全部 739 处路面下陷沟槽与重复叠高的发光锯齿护栏），改为严格沿真实弧形园路外缘布置 64 盏幂等不叠高的低矮暖光草坪柱灯，并在 `mountain_and_bridge.py` 中全局加固 `find_ground_y` 防叠高机制与自动化回归断言。
 - **v2.1.0**：依据 **37 张实地实景照片** 完成全校园 **9 大架构与山地高差重构**——主楼北侧 2 层通高 `2×4` 巨柱高架连桥（桥面 `Y=92` 平接 3F 双开北门、下穿 `Y=80` 沥青环路、双侧欧式石栏杆/灯柱/斜置纪念展碑 + 4F 牛腿挑台与 5F–6F 凹槽壁柱）、主楼北 12 格垂直毛石挡土墙与常春藤/崖顶绿柱铁链护栏、中轴石阶步道与校史馆东门玻璃雨棚/黑色铁艺卷草栏杆、学苑餐厅东广场两级垂直挡土墙与双跑大台阶、丁香园东北陡丘（`Y=103`）暖金透光白色八角圆顶望海亭、十二公寓东行三跑蓝灯大台阶、图书馆西侧方柱架空穿行大台阶与发光阶梯绿植花台、大活北广场/东南爬坡路垂直灰石挡土墙、远遥山 `Y=224` 锥峰与山顶白色球形雷达站。
 - **v2.0.5**：全面修复全校 **284 盏路灯朝向**——中轴大道 18 盏路灯全部对称向内悬挑，主干道蓝白路灯消除 90° 偏转，园灯与广场灯按路面铺装精准定向，并将夜间补光移至灯罩正下方；全图 30,780 区块通过 13 维度零缺陷自动质检。
 - **v2.0.4**：新增南校门 / 校训石 / 哈工大星 3D 文字匾额、田径场红白跑道与 15 片篮球场 / 13 片网球场真实涂装、主楼透光南窗与 B1 双创基地（清空 4,012 格土石 + 93 盏照明）、全校 453 张 100% 可入睡床铺，并修通安学楼与图书馆动线。
@@ -130,7 +132,15 @@
 
 ## 旗舰室内精装与校园生活
 
-全校 55 栋室内建筑均完成分层建模与家具陈设，覆盖图书馆、主楼、教学楼群、三大食堂、1–14 号公寓、球类馆、快递驿站、创业园与专业实验室。
+从十四公寓 A 栋的 1201 寝室出发，去学子餐厅找一个靠窗卡座，再到主楼三楼走一趟北连桥。[校园生活游览指南](previews/campus-life/README.md) 收录了 17 张游戏实拍、传送坐标和安装说明。
+
+| 十四公寓 A 栋 1201 · 四人寝 | 五公寓 · 双床间 |
+| :---: | :---: |
+| ![十四公寓窗边书桌与上铺](previews/campus-life/02-room.jpg) | ![五公寓双床间](previews/campus-life/05-twin.jpg) |
+| **学子餐厅 · 一层档口** | **天雅轩 · 宴会厅** |
+| ![学子餐厅一层](previews/campus-life/10-dining.jpg) | ![天雅轩一层](previews/campus-life/15-banquet.jpg) |
+
+本版布置了 104 间高区四人寝、57 间老公寓样板间和 10 间留学生公寓。学子餐厅、学苑餐厅和天雅轩共设 2,393 个餐位。室内陈设及菜单为游戏场景设计，餐食、洗衣机和收银机仅供观赏。部分门后仍有未建模的空间。
 
 | 图书馆 3F–5F 挑高中庭与 4 格宽中庭横梯 | 主楼 4F 13 格挑高红色大礼堂（含两侧 5F 挑台） |
 | :---: | :---: |
@@ -140,9 +150,9 @@
 | :---: | :---: |
 | ![明学楼阶梯教室](previews/ingame_s2_mingxue_class.png) | ![学子餐厅自动扶梯](previews/ingame_s2_xuezi_escalator.png) |
 
-| 十四公寓 A 栋高层精装寝室（4 张可睡觉床铺 + 书桌台灯） | 蜗窝咖啡 1F 意式咖啡机吧台、咖啡席与吊灯 |
+| 学子餐厅一层靠窗卡座 | 蜗窝咖啡 1F 意式咖啡机吧台、咖啡席与吊灯 |
 | :---: | :---: |
-| ![十四公寓精装寝室](previews/ingame_s3_dorm14a_room.png) | ![蜗窝咖啡吧台](previews/ingame_s2_wowo_cafe.png) |
+| ![学子餐厅靠窗卡座](previews/campus-life/12-booth.jpg) | ![蜗窝咖啡吧台](previews/ingame_s2_wowo_cafe.png) |
 
 <details>
 <summary>展开查看全部其余室内场景细节（16 张：电梯厅 · 礼堂 · 食堂 · 校史馆 · 球类馆 · 实验室等）</summary>
@@ -163,9 +173,9 @@
 | :---: | :---: |
 | ![宁学楼互动电梯厅](previews/ingame_s2_ningxue_elev.png) | ![研学楼双梯大厅](previews/ingame_s2_yanxue_elev.png) |
 
-| 十四公寓 A 栋 2F 双梯互动电梯厅（1F–12F 全暗藏） | 学子餐厅 1F 大理石热菜明档、叠盘与读卡器 |
+| 十四公寓 A 栋 2F 双梯互动电梯厅（1F–12F 全暗藏） | 学子餐厅一层砂锅米线档口 |
 | :---: | :---: |
-| ![十四公寓互动电梯厅](previews/ingame_s3_dorm14a_elev.png) | ![学子餐厅热菜明档](previews/ingame_s2_xuezi_dining.png) |
+| ![十四公寓互动电梯厅](previews/ingame_s3_dorm14a_elev.png) | ![学子餐厅热菜明档](previews/campus-life/11-kitchen.jpg) |
 
 | 校史馆 1F 百年展廊（玻璃文献柜 + 高清展板） | 综合球类馆 1F（32 张蓝面乒乓球台 + 3D 球拍） |
 | :---: | :---: |
@@ -190,7 +200,7 @@
 ### 1. 环境安装（推荐一键整合包，零手动配 Mod）
 
 #### 方式 A：拖入 `.mrpack` 整合包一键安装（推荐）
-1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.1.1.mrpack`（仅约 14 KB，**不含地图存档**）。
+1. 在最新 [Release](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/latest) 下载 `HITWH_Campus_Modpack_MC1.21.1_Fabric_v2.2.0.mrpack`（仅约 14 KB，**不含地图存档**）。
 2. 将该 `.mrpack` 文件**直接拖入 PCL2 / HMCL / XMCL / Prism Launcher / Modrinth App 窗口**并确认安装（需保证电脑已安装 `Java 21`，建议分配 `4G ~ 6G` 内存）。
 3. 启动器会自动联网安装 **Minecraft `1.21.1` + Fabric Loader `0.20.1`**、下方清单中的全部 12 个 Mod、**`Complementary Unbound r5.10.1` 光影**，并自动应用预设配置（简体中文、4 个必开内置连接材质资源包、默认开启光影、Distant Horizons `PRE_EXISTING_ONLY` 远视距防越界配置）。
 
@@ -201,16 +211,16 @@
 - 按下方 [Mod 清单与内置资源包](#mods) 自行安装对应模组与资源包。
 
 ### 2. 安装存档与 36 个校园地标
-1. 前往最新 [Releases (v2.1.1)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.1.1) 下载地图存档 `HITWH_Campus_15x_v2.1.1_MC1.21.1_Yuushya.zip`。
-2. 解压得到 `HITWH_Campus_15x` 文件夹，放入你的整合包实例 `saves/` 目录中。
+1. 前往最新 [Releases (v2.2.0)](https://github.com/Miraculy/HITWH-Minecraft-Yuushya/releases/tag/v2.2.0) 下载地图存档 `HITWH_Campus_15x_v2.2.0_MC1.21.1_Yuushya.zip`。
+2. 将解压得到的 `HITWHCampusLife` 文件夹放入实例的 `saves/` 目录，确认 `saves/HITWHCampusLife/level.dat` 存在。进入单人游戏，选择名称末尾带有「校园生活 v2.2.0」的世界。
 3. 进入存档默认出生在 **南校门广场 `(0, 72, 549)`**，面朝正北中轴线直望校训石、阳光广场与主楼（H 楼）；默认创造模式、和平难度。
-4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_36.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
+4. *（可选）* 下载 `HITWH_Xaero_Waypoints_15x_v2.2.0.zip` 并直接解压至实例根目录（`.minecraft/`），即可在 Xaero 小地图 / 大地图（按 `M` 键）中使用预置的 **36 个 1.5:1 校园传送路径点**。
 
 ### 3. 互动电梯与宿舍玩法（纯原版命令方块，无需额外 Mod）
 - 全校 **11 栋高层与公共建筑（12 组电梯厅）** 配备玻璃滑动门互动电梯（所有命令方块完全隐藏在墙体内）：
   - **覆盖楼宇**：图书馆（1F–5F）、主楼东翼（B1 / 1F–5F，1F 通高大堂右侧立柱另设快捷选层按钮）、宁学楼东厅（1F–5F）、研学楼北/南双梯（1F–5F）、学子餐厅南侧客梯（1F–4F）、十三公寓 A/B 栋（1F–12F）、十四公寓 A/B/C 栋（1F–12F）、天雅苑宾馆（1F–2F）。
   - **操作方式**：点击 **中间石质按钮** 弹出彩色聊天框选层菜单（12 层自动 4 列排布，附带到达提示音）；点击 **两侧木质按钮** 一键 **▲ 上一层 / ▼ 下一层**。
-- **宿舍与宾馆入睡**：全校 1–14 公寓、留学生公寓与天雅苑宾馆的全部 **453 张床铺**（含上床下桌与 103 组床侧橡木踏步）均 100% 净空畅通，夜晚可直接右键入睡跳过黑夜。
+- **寝室与床铺**　全校共有 561 张床。夜间可右键床铺入睡。十三、十四公寓的高床房可以从两侧木梯登上上铺，净高有限的房间采用矮床。
 
 <a id="mods"></a>
 
@@ -269,9 +279,9 @@
 | **运动双创** | 田径体育场 | `/tp -398 72 217` | 红白跑道、邻接 15 片篮球场与 13 片网球场 |
 | **运动双创** | 综合球类馆（1F 乒乓球厅） | `/tp -268 105 -919` | 32 张蓝面乒乓球台与 3D 球拍 |
 | **运动双创** | 创新创业园北楼（1F 创客厅） | `/tp -905 77 -616` | 路演创客空间与共享工位 |
-| **校园生活** | 学子 / 学苑 / 天雅轩餐厅 | `/tp -398 87 -597` · `/tp -266 86 -360` · `/tp 99 112 -729` | 双排自动扶梯、学苑东双跑大台阶 `-217 85 -347` |
+| **校园生活** | 学子 / 学苑 / 天雅轩餐厅 | `/tp @s -421.5 87 -601.5 -27 6` · `/tp @s -292.5 86 -340.5 90 8` · `/tp @s 77.5 112 -734.5 132 4` | 双排自动扶梯、学苑东双跑大台阶 `-217 85 -347` |
 | **山海风光** | 丁香园山顶望海亭 & 远遥雷达峰 | `/tp -273 104 -768` · `/tp -130 225 -1480` | `Y=103` 陡丘暖金圆顶亭 · `Y=224` 远遥锥峰白色雷达站 |
-| **校园生活** | 十四公寓 A 栋（2F 电梯 / 12F 寝室） | `/tp 276 142 -800` · `/tp 254 191 -811` | 1F–12F 互动电梯、山顶海景可入睡寝室 |
+| **校园生活** | 十四公寓 A 栋（2F 电梯 / 12F 寝室） | `/tp 276 142 -800` · `/tp @s 254.5 191 -805.5 180 5` | 1F–12F 互动电梯、可入睡的高层寝室 |
 | **校园生活** | 快递驿站（1F 包裹货架区） | `/tp -291 90 -575` | 多规格包裹货架与三排荧光灯管 |
 | **山海风光** | 金海滩与小石岛防波堤 | `/tp -1440 65 -240` · `/tp -1387 65 -1235` | 威海黄金海岸线、小石岛湾与落日视角 |
 
