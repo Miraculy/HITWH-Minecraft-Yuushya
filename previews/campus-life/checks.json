@@ -1,10 +1,10 @@
 {
-  "version": "v2.8.1",
-  "archive_name": "HITWH_Campus_15x_v2.8.1_MC1.21.1_Yuushya.zip",
-  "sha256": "d78019f888bda35fe66d12d430f6d5f976632e76c833921b09cb6e1c22d66f17",
-  "tested_at": "2026-12-28 01:13:23 +08:00",
+  "version": "v2.8.2",
+  "archive_name": "HITWH_Campus_15x_v2.8.2_MC1.21.1_Yuushya.zip",
+  "sha256": "4b4ee5500268c394df5d81690ff767f53ce0dd6c86d3eabc6b58b8091ef684a7",
+  "tested_at": "2026-12-28 07:37:07 +08:00",
   "world_folder": "HITWHCampusLife",
-  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 校园围墙与室外勘误 v2.8.1",
+  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 主楼广场全3D车阵升级 v2.8.2",
   "yuushya_batch2_upgrade": {
     "dahu_framed_windows": true,
     "tanhai_framed_windows": true,
@@ -196,7 +196,7 @@
     }
   },
   "v28_perimeter_audit": {
-    "candidate": "/tmp/v281_candidate/HITWH_v281_candidate.zip",
+    "candidate": "/tmp/v282_build/HITWH_v282_test.zip",
     "passed": true,
     "G1_G4_sidewalk_tests": {
       "G1_west_beach": {
@@ -398,161 +398,6 @@
           "text": "{\"text\": \"小  东  门\", \"color\": \"#FFD78B\", \"bold\": true}"
         }
       ]
-    }
-  },
-  "v281_outdoor_repair": {
-    "entity_patch": {
-      "s09_removed": 1,
-      "s07_moved_from_old_chunk": 1,
-      "s07_new_pos": [
-        -620.5,
-        91.5,
-        -851.92
-      ]
-    },
-    "anti_recurrence": {
-      "hydrants_rejected": {
-        "H01": true,
-        "H07": true,
-        "H08": true,
-        "H09": true,
-        "H10": true,
-        "H15": true,
-        "H16": true
-      },
-      "t03_rejected": true,
-      "s09_rejected": true,
-      "s07_old_rejected": true,
-      "s07_new_accepted": true,
-      "all_passed": true
-    },
-    "exact_diff": {
-      "blocks_reverted": 10,
-      "block_details": [
-        {
-          "id": "H01",
-          "xyz": [
-            -16,
-            76,
-            490
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "smooth_stonetile"
-        },
-        {
-          "id": "H07",
-          "xyz": [
-            -35,
-            83,
-            32
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "black_concrete_top"
-        },
-        {
-          "id": "H08",
-          "xyz": [
-            35,
-            83,
-            32
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "smooth_dark_stonetile"
-        },
-        {
-          "id": "H09",
-          "xyz": [
-            -45,
-            99,
-            -114
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "smooth_stone_slab"
-        },
-        {
-          "id": "H10",
-          "xyz": [
-            45,
-            99,
-            -114
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "smooth_stone_slab"
-        },
-        {
-          "id": "H15",
-          "xyz": [
-            182,
-            86,
-            468
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "smooth_quartz"
-        },
-        {
-          "id": "H16",
-          "xyz": [
-            -330,
-            72,
-            180
-          ],
-          "before": "fire_hydrant",
-          "after": "air",
-          "support_preserved": "white_concrete_top"
-        },
-        {
-          "id": "T03_post",
-          "xyz": [
-            15,
-            81,
-            -112
-          ],
-          "before": "post_gray_concrete",
-          "after": "air"
-        },
-        {
-          "id": "T03_pole",
-          "xyz": [
-            15,
-            82,
-            -112
-          ],
-          "before": "pole_gray_concrete",
-          "after": "air"
-        },
-        {
-          "id": "T03_sign",
-          "xyz": [
-            15,
-            83,
-            -112
-          ],
-          "before": "traffic_sign_18",
-          "after": "air"
-        }
-      ],
-      "s09_remaining": 0,
-      "s07_occurrences": 1,
-      "s07_pos": [
-        -620.5,
-        91.5,
-        -851.92
-      ],
-      "s07_5pt_backing": [
-        "smooth_stonetile",
-        "smooth_stonetile",
-        "smooth_stonetile",
-        "smooth_stonetile",
-        "smooth_stonetile"
-      ],
-      "duplicate_uuids_worldwide": 0,
-      "passed": true
     }
   }
 }
