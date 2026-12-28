@@ -1,10 +1,10 @@
 {
-  "version": "v2.8.2",
-  "archive_name": "HITWH_Campus_15x_v2.8.2_MC1.21.1_Yuushya.zip",
-  "sha256": "4b4ee5500268c394df5d81690ff767f53ce0dd6c86d3eabc6b58b8091ef684a7",
-  "tested_at": "2026-12-28 07:37:07 +08:00",
+  "version": "v2.9.0",
+  "archive_name": "HITWH_Campus_15x_v2.9.0_MC1.21.1_Yuushya.zip",
+  "sha256": "ff0be65bba45b452c89d3ffe51ef5e1e52051c0ec7f57f7abbbc5926abb7eb71",
+  "tested_at": "2026-12-28 08:18:41 +08:00",
   "world_folder": "HITWHCampusLife",
-  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 主楼广场全3D车阵升级 v2.8.2",
+  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 寝室与天雅苑客房精装 v2.9.0",
   "yuushya_batch2_upgrade": {
     "dahu_framed_windows": true,
     "tanhai_framed_windows": true,
@@ -28,7 +28,7 @@
       "dahu_scarlet": 1911
     }
   },
-  "yuushya_visual_upgrade": {
+  "yuushya_batch1_upgrade": {
     "bridge_marble_columns": true,
     "gazebo_marble_columns": true,
     "modern_outdoor_stairs": true,
@@ -41,7 +41,7 @@
     "court_wire_fences": true,
     "tennis_nets_13": true
   },
-  "mountain_and_bridge": {
+  "mountain_bridge_check": {
     "main_rear_bridge": true,
     "main_north_retaining_wall": true,
     "history_museum_entrance": true,
@@ -53,7 +53,7 @@
     "yuanyao_radome": true,
     "gongda_shike_clean": true
   },
-  "campus_life_interiors": {
+  "campus_life_check": {
     "rooms_connected_to_lifts": 104,
     "bridge": {
       "walk_y": 93,
@@ -69,7 +69,7 @@
     "xuezi_reachable_chairs": 1977,
     "older_doorways_checked": 57
   },
-  "validate_world": {
+  "full_world_validate": {
     "chunks": {
       "region_files": 49,
       "empty_mca": 0,
@@ -93,8 +93,8 @@
       "obstructed_headroom": 0
     },
     "doors": {
-      "lower": 3620,
-      "upper": 3620,
+      "lower": 3677,
+      "upper": 3677,
       "orphan_halves": 0,
       "blocked_or_floating_tall_doors": 0
     },
@@ -125,7 +125,7 @@
       "foliage_detail": {}
     },
     "furniture_and_stairs": {
-      "furniture_blocks": 61272,
+      "furniture_blocks": 61034,
       "floating_furniture": 0,
       "chair_on_desk": 0,
       "low_headroom_stairs": 0
@@ -196,7 +196,7 @@
     }
   },
   "v28_perimeter_audit": {
-    "candidate": "/tmp/v282_build/HITWH_v282_test.zip",
+    "candidate": "HITWH_Campus_15x_v2.9.0_MC1.21.1_Yuushya.zip",
     "passed": true,
     "G1_G4_sidewalk_tests": {
       "G1_west_beach": {
@@ -398,6 +398,100 @@
           "text": "{\"text\": \"小  东  门\", \"color\": \"#FFD78B\", \"bold\": true}"
         }
       ]
+    }
+  },
+  "v29_rooms_upgrade": {
+    "source": "HITWH_Campus_15x_v2.8.2_MC1.21.1_Yuushya.zip",
+    "source_sha256": "4b4ee5500268c394df5d81690ff767f53ce0dd6c86d3eabc6b58b8091ef684a7",
+    "unchanged_chunks": 30748,
+    "changes": {
+      "landing_tiles": 7,
+      "threshold_doors": 6,
+      "end_rooms": 5,
+      "dorm_beds": 45,
+      "new_rooms": 40,
+      "dorm_beds_moved": 1,
+      "hotel_stair_turns": 1,
+      "hotel_rooms": 5,
+      "hotel_washrooms": 2,
+      "hotel_beds": 9,
+      "hotel_beds_moved": 5,
+      "blocks_changed": 3868,
+      "chunks_changed": 32,
+      "yuushya_types": 51,
+      "lights_tuned": 184
+    },
+    "beds_checked": 54,
+    "bed_access_before": 40,
+    "bed_access_after": 54,
+    "chairs_checked": 50,
+    "min_wake_tiles": 2,
+    "walk_steps_range": [
+      12,
+      96
+    ],
+    "ingame_sleep_trial_passed": "54/54",
+    "regression": {
+      "levels": 32,
+      "stats": {
+        "beds": {
+          "total": 126,
+          "before": 76,
+          "after": 81,
+          "lost": 0
+        },
+        "beds_secondary": {
+          "total": 24,
+          "before": 5,
+          "after": 5,
+          "lost": 0
+        },
+        "doors": {
+          "total": 744,
+          "before": 130,
+          "after": 137,
+          "lost": 0
+        },
+        "doors_secondary": {
+          "total": 199,
+          "before": 5,
+          "after": 5,
+          "lost": 0
+        },
+        "old_door_routes": {
+          "total": 29,
+          "before": 19,
+          "after": 19,
+          "lost": 0
+        },
+        "old_door_routes_secondary": {
+          "total": 5,
+          "before": 0,
+          "after": 0,
+          "lost": 0
+        },
+        "old_thresholds": {
+          "total": 57,
+          "before": 57,
+          "after": 57,
+          "lost": 0
+        },
+        "origins": {
+          "total": 32,
+          "before": 31,
+          "after": 32,
+          "lost": 0
+        },
+        "origins_secondary": {
+          "total": 6,
+          "before": 6,
+          "after": 6,
+          "lost": 0
+        }
+      },
+      "regressions": [],
+      "source": "HITWH_Campus_15x_v2.8.2_MC1.21.1_Yuushya.zip",
+      "candidate": "HITWH_Campus_15x_v2.9.0_MC1.21.1_Yuushya.zip"
     }
   }
 }
