@@ -1,10 +1,10 @@
 {
-  "version": "v2.9.0",
-  "archive_name": "HITWH_Campus_15x_v2.9.0_MC1.21.1_Yuushya.zip",
-  "sha256": "ff0be65bba45b452c89d3ffe51ef5e1e52051c0ec7f57f7abbbc5926abb7eb71",
-  "tested_at": "2026-12-28 08:18:41 +08:00",
+  "version": "v2.9.1",
+  "archive_name": "HITWH_Campus_15x_v2.9.1_MC1.21.1_Yuushya.zip",
+  "sha256": "34937a46c6c2967aa3ce6685c6b34232a7a90d228f631603026ba0609592ff0d",
+  "tested_at": "2026-12-30 15:05:20 +08:00",
   "world_folder": "HITWHCampusLife",
-  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 寝室与天雅苑客房精装 v2.9.0",
+  "level_name": "哈尔滨工业大学(威海) 1.5:1 校园世界 · 全校教学科研与高层寝室精装 v2.9.1",
   "yuushya_batch2_upgrade": {
     "dahu_framed_windows": true,
     "tanhai_framed_windows": true,
@@ -59,8 +59,8 @@
       "walk_y": 93,
       "doors": 2,
       "steps_to_bridge_z_minus_106": [
-        187,
-        186
+        157,
+        156
       ],
       "clear_width": 4,
       "guardrail_length_each_side": 67
@@ -79,22 +79,22 @@
       "non_bmp": 0,
       "bad_json": 0,
       "block_entities": {
-        "minecraft:bed": 1534,
+        "minecraft:bed": 12022,
         "minecraft:command_block": 500,
         "minecraft:sign": 263
       }
     },
     "beds": {
-      "total_beds": 767,
-      "halves": 1534,
+      "total_beds": 6011,
+      "halves": 12022,
       "missing_be": 0,
       "extra_be": 0,
       "orphan_halves": 0,
       "obstructed_headroom": 0
     },
     "doors": {
-      "lower": 3677,
-      "upper": 3677,
+      "lower": 5815,
+      "upper": 5815,
       "orphan_halves": 0,
       "blocked_or_floating_tall_doors": 0
     },
@@ -110,7 +110,7 @@
     "lighting": {
       "buildings_checked": 55,
       "dark_buildings": 0,
-      "main_b1_lights": 93
+      "main_b1_lights": 85
     },
     "elevators": {
       "cmd_blocks": 500,
@@ -125,7 +125,7 @@
       "foliage_detail": {}
     },
     "furniture_and_stairs": {
-      "furniture_blocks": 61034,
+      "furniture_blocks": 98200,
       "floating_furniture": 0,
       "chair_on_desk": 0,
       "low_headroom_stairs": 0
@@ -167,7 +167,7 @@
           ]
         }
       ],
-      "interior_signs": 611
+      "interior_signs": 1613
     },
     "waypoints": {
       "total": 36,
@@ -196,7 +196,7 @@
     }
   },
   "v28_perimeter_audit": {
-    "candidate": "HITWH_Campus_15x_v2.9.0_MC1.21.1_Yuushya.zip",
+    "candidate": "HITWH_Campus_15x_v2.9.1_MC1.21.1_Yuushya.zip",
     "passed": true,
     "G1_G4_sidewalk_tests": {
       "G1_west_beach": {
@@ -493,5 +493,36 @@
       "source": "HITWH_Campus_15x_v2.8.2_MC1.21.1_Yuushya.zip",
       "candidate": "HITWH_Campus_15x_v2.9.0_MC1.21.1_Yuushya.zip"
     }
+  },
+  "v291_cumulative_upgrade": {
+    "base_version": "v2.9.0",
+    "base_sha256": "ff0be65bba45b452c89d3ffe51ef5e1e52051c0ec7f57f7abbbc5926abb7eb71",
+    "chunks_changed_since_v290": 865,
+    "chunks_unchanged_since_v290": 29915,
+    "v30_outdoor_blocks_preserved": 2657,
+    "v30_outdoor_mismatches": 0,
+    "v39_main_towers": {
+      "rooms_built_or_rebuilt": 368,
+      "twin_dorm_rooms": 312,
+      "main_and_podium_rooms": 56,
+      "beds_added_in_v39": 624,
+      "total_world_beds": 6011,
+      "total_world_furniture": 98200,
+      "total_world_signs": 1613,
+      "exterior_window_aligned_dorms": 312,
+      "survival_walk_trials_passed": "12/12",
+      "ingame_sleep_trials_passed": "10/10",
+      "final_offscreen_shots_verified": "21/21"
+    },
+    "batches_included": [
+      "v30_outdoor (2,657 blocks, 6/6 outdoor fixes)",
+      "v30_interiors + v30_access + v31_rooms (13 old dorms full room-level & stair-shaft overhaul)",
+      "v32_teaching + v34_routes (Ningxue/Gongxue/Mingxue classrooms & routes)",
+      "v35_wings (201 research & teaching rooms)",
+      "v36_rooms (85 rooms: Boxue/Anxue/Teaching D)",
+      "v37_rooms (142 rooms: Chongxue/Yixue/Tanxue/Fanxue)",
+      "v38_integration (full-campus 4,100-seat alignment & 21 terminal polish)",
+      "v39_residential (368 rooms: Main Building B1/3F-5F + 13A/13B/14A/14B/14C high-rise dorms & podiums)"
+    ]
   }
 }
